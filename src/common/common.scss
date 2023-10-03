@@ -1,0 +1,79 @@
+
+:root {
+    --width_base: 1920;
+    --revaza-brown: #987532;
+    --revaza-black: #000;
+    --revaza-white: #fff;
+    --revaza-grey: #DFDFDF;
+    --revaza-dark: #1D1B1A;
+}
+.color-white{
+    color: var(--revaza-white);
+}
+.color-black{
+    color: var(--revaza-black);
+}
+.color-brown{
+    color: var(--revaza-brown);
+}
+body {
+    background-color: #fff;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: var(--color-white) !important;
+}
+
+a,
+a:hover {
+    text-decoration: none !important;
+}
+.container {
+    width: calc(100vw*(1700/var(--width_base)));
+    margin: auto;
+}
+
+.container-main {
+    width: 100%;
+}
+
+h1{
+    color: var( --revaza-brown);
+    font-family: Tinos;
+    font-size: calc(100vw*(60/var(--width_base)));
+    font-style: normal;
+    font-weight: 700;
+    line-height: calc(100vw*(60/var(--width_base)));
+    margin-bottom: 0px !important;
+}
+h2{
+    color: var(--revaza-brown);
+    font-family: Tinos;
+    font-size: calc(100vw*(44/var(--width_base)));
+    font-style: normal;
+    font-weight: 700;
+    line-height: calc(100vw*(52.8/var(--width_base)));
+    margin-bottom: 0px !important;
+}
+.p-24{
+    font-family: Lato;
+    font-size: calc(100vw*(24/var(--width_base)));
+    font-style: normal;
+    font-weight: 300;
+    line-height: calc(100vw*(28/var(--width_base)));
+    margin-bottom: 0px !important;
+}
+.h1-home{
+    color: var(--revaza-grey);
+    font-family: Tinos;
+    font-size: calc(100vw*(40/var(--width_base)));
+    font-style: normal;
+    font-weight: 700;
+    line-height: calc(100vw*(48/var(--width_base)));
+    margin-bottom: 0px !important;
+}
