@@ -22,7 +22,20 @@ $puesto = get_field("puesto");
 <main>
     <section class="relative">
         <div class="h-auto; w-auto;">
-            <img src="https://img.freepik.com/foto-gratis/textura-pared-estuco-azul-marino-relieve-decorativo-abstracto-grunge-fondo-color-rugoso-gran-angular_1258-28311.jpg" class="banner-nosotros" alt="">
+            <?php foreach ($imagenes_ban as $imagen) : ?>
+                <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
+            <?php endforeach ?>
+        </div>
+        <div id="#ban_nosotros" class="splide">
+            <div class="splide__track">
+                <ul class="splide__list">
+                    <?php foreach ($imagenes_ban as $imagen) : ?>
+                        <li class="splide__slide">
+                            <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
+                        </li>
+                    <?php endforeach ?>
+                </ul>
+            </div>
         </div>
         <div class="div-banner-nosotros bg-white absolute">
             <h1><?= $titulo_ban ?></h1>
@@ -32,20 +45,28 @@ $puesto = get_field("puesto");
     <section class="container py-240">
         <h2>SOCIOS</h2>
         <div class="div-socios">
-            <div class="h-auto w-auto">
-                <img src="https://img.freepik.com/vector-gratis/fondo-geometrico-plano_23-2148967370.jpg" class="h-462 w-462" alt="">
-                <div class="h-131 w-462 pt-24 pb-24 text-center" style="background:#cca36e">
-                    <h3>NOMBRE</h3>
-                    <p>ouesto ouesto</p>
+            <?php foreach ($socios as $socio) : ?>
+                <div class="card-socio h-auto w-auto">
+                    <img src="<?= $socio['imagen']['url'] ?>" alt="<?= $socio['imagen']['alt'] ?>">
+                    <div class="div-card text-center">
+                        <h3 class="color-white"><?= $socio['nombre'] ?></h3>
+                        <p class="color-white p-24"><?= $socio['puesto'] ?></p>
+                        <a href="<?= $socio['linkedin'] ?>" target="_blank">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M2 0C0.895431 0 0 0.895431 0 2V30C0 31.1046 0.895431 32 2 32H30C31.1046 32 32 31.1046 32 30V2C32 0.895431 31.1046 0 30 0H2ZM27.3745 18.1V27.375H22.492V18.7475C22.492 18.0977 22.2339 17.4746 21.7744 17.0151C21.315 16.5556 20.6918 16.2975 20.042 16.2975C18.6945 16.2975 17.6095 17.4 17.6095 18.7475V27.375H12.727V12.7275H17.6095V14.67C18.4495 13.305 20.182 12.395 21.6695 12.395C23.1826 12.395 24.6337 12.9961 25.7036 14.066C26.7735 15.1359 27.3745 16.587 27.3745 18.1ZM9.11843 9.11891C8.56707 9.67027 7.81927 9.98002 7.03953 9.98002C5.41203 9.98002 4.08203 8.66752 4.08203 7.04002C4.08203 6.25564 4.39362 5.50339 4.94826 4.94875C5.5029 4.39411 6.25515 4.08252 7.03953 4.08252C8.66703 4.08252 9.97953 5.41252 9.97953 7.04002C9.97953 7.81976 9.66978 8.56756 9.11843 9.11891ZM9.47203 12.7275V27.375H4.62453V12.7275H9.47203Z" fill="white" />
+                            </svg>
+
+                        </a>
+
+                    </div>
                 </div>
-            </div>
+            <?php endforeach ?>
         </div>
     </section>
     <section class="relative h-auto w-auto">
-        <img src="https://img.freepik.com/foto-gratis/textura-pared-estuco-azul-marino-relieve-decorativo-abstracto-grunge-fondo-color-rugoso-gran-angular_1258-28311.jpg" class="h-794 w-full" alt="">
-        <div class="p-36 absolute top-218 left-446">
+        <img src="<?= $imagen_ban2['url'] ?>" class="h-794 w-full" alt="<?= $imagen_ban2['alt'] ?>">
+        <div class="p-36 absolute color-white texto-div text-center">
             <?= $texto_ban2 ?>
-            <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
         </div>
     </section>
     <section class="pt-133 pb-133">
@@ -54,7 +75,7 @@ $puesto = get_field("puesto");
             <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
         </div>
         <div>
-            <?= $pilares ?>
+
         </div>
     </section>
     <section class="pt-135 pb-135">
@@ -63,14 +84,14 @@ $puesto = get_field("puesto");
         </div>
         <div class="flex">
             <div>
-            <?= $detalle_mi ?>
-            <h4>Mision</h4>
-            <p class="p-24"></p>
+                <?= $detalle_mi ?>
+                <h4>Mision</h4>
+                <p class="p-24"></p>
             </div>
             <div>
-            <?= $detalle_vi ?>
-            <h4>Vision</h4>
-            <p class="p-24"></p>
+                <?= $detalle_vi ?>
+                <h4>Vision</h4>
+                <p class="p-24"></p>
             </div>
         </div>
     </section>

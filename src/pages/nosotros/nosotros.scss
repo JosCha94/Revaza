@@ -1,20 +1,22 @@
 // BANNER
 
-.banner-nosotros{
+.banner-nosotros {
     height: calc(100vw*(1095/var(--width_base)));
     width: 100%;
 }
 
-.div-banner-nosotros{
+.div-banner-nosotros {
     height: calc(100vw*(660/var(--width_base)));
     width: calc(100vw*(660/var(--width_base)));
     left: calc(100vw*(110/var(--width_base)));
     top: calc(100vw*(230/var(--width_base)));
     padding-left: calc(100vw*(57/var(--width_base)));
-    h1{
-        margin-top: calc(100vw*(186/var(--width_base)));        
+
+    h1 {
+        margin-top: calc(100vw*(186/var(--width_base)));
     }
-    p{
+
+    p {
         margin-top: calc(100vw*(34/var(--width_base)));
         height: calc(100vw*(190/var(--width_base)));
         width: calc(100vw*(238/var(--width_base)));
@@ -23,17 +25,48 @@
 
 // SOCIOS
 
-.py-240{
+.py-240 {
     padding-top: calc(100vw*(240/var(--width_base)));
     padding-bottom: calc(100vw*(240/var(--width_base)));
 }
 
-.div-socios{
+.div-socios {
     margin-top: calc(100vw*(52/var(--width_base)));
     display: flex;
     justify-content: center;
     gap: calc(100vw*(36/var(--width_base)));
 
+    .card-socio {
+        img {
+            width: calc(100vw*(462/var(--width_base)));
+            height: calc(100vw*(462/var(--width_base)));
+        }
+
+        .div-card {
+            width: calc(100vw*(462/var(--width_base)));
+            height: calc(100vw*(192/var(--width_base)));
+            padding-bottom: calc(100vw*(24/var(--width_base)));
+            padding-top: calc(100vw*(24/var(--width_base)));
+            background-color: var(--revaza-brown);
+
+            a {
+                svg {
+                    margin-top: calc(100vw*(24/var(--width_base)));
+                    width: calc(100vw*(32/var(--width_base)));
+                    height: calc(100vw*(32/var(--width_base)));
+                }
+            }
+        }
+    }
+
+}
+
+// BANNER 2
+
+.texto-div{
+    top: calc(100vw*(218/var(--width_base)));
+    left:calc(100vw*(446/var(--width_base)));
+    width:calc(100vw*(1015/var(--width_base)))
 }
 
 
@@ -81,6 +114,7 @@
 .pb-133 {
     padding-bottom: calc(100vw*(133/var(--width_base)))
 }
+
 .pt-135 {
     padding-top: calc(100vw*(135/var(--width_base)))
 }
@@ -88,6 +122,7 @@
 .pb-135 {
     padding-bottom: calc(100vw*(135/var(--width_base)))
 }
+
 .pt-100 {
     padding-top: calc(100vw*(100/var(--width_base)))
 }
@@ -95,6 +130,7 @@
 .pb-100 {
     padding-bottom: calc(100vw*(100/var(--width_base)))
 }
+
 .h-850 {
     height: calc(100vw*(850/var(--width_base)));
 }
