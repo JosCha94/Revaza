@@ -18,15 +18,11 @@ $titulo_dis = get_field("titulo");
 $discurso = get_field("discurso");
 $nombre = get_field("nombre");
 $puesto = get_field("puesto");
+$imagen_disc = get_field("imagen");
 ?>
 <main>
     <section class="relative">
-        <div class="h-auto; w-auto;">
-            <?php foreach ($imagenes_ban as $imagen) : ?>
-                <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
-            <?php endforeach ?>
-        </div>
-        <div id="#ban_nosotros" class="splide">
+        <div id="banner_nosotros" class="splide h-auto w-auto">
             <div class="splide__track">
                 <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
@@ -37,9 +33,9 @@ $puesto = get_field("puesto");
                 </ul>
             </div>
         </div>
-        <div class="h-660 w-660 bg-white absolute top-118 left-110 pl-57">
-            <h1 class="p-24 mt-186 mb-34">tttttt <?= $titulo_ban ?></h1>
-            <p>testo testo<br>texto texto <br>testo testo<br>texto texto<?= $texto_ban ?></p>
+        <div class="div-banner-nosotros bg-white absolute">
+            <h1><?= $titulo_ban ?></h1>
+            <p class="p-24"><?= $texto_ban ?></p>
         </div>
     </section>
     <section class="container py-240">
@@ -63,45 +59,85 @@ $puesto = get_field("puesto");
             <?php endforeach ?>
         </div>
     </section>
-    <section class="relative h-auto w-auto">
-        <img src="<?= $imagen_ban2['url'] ?>" class="h-794 w-full" alt="<?= $imagen_ban2['alt'] ?>">
+    <section class="relative h-auto w-auto banner2">
+        <img src="<?= $imagen_ban2['url'] ?>" alt="<?= $imagen_ban2['alt'] ?>">
         <div class="p-36 absolute color-white texto-div text-center">
             <?= $texto_ban2 ?>
         </div>
     </section>
-    <section class="pt-133 pb-133">
-        <div>
+    <section class="pilares container">
+        <div class="texto-pilar">
             <h2>NUESTROS PILARES</h2>
-            <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
+            <p class="p-24">Somos un grupo empresarial comprometido con la aceleración del crecimiento económico del país y de nuestra gent</p>
         </div>
-        <div>
-            <?= $pilares ?>
+        <div class="div-pilares">
+            <?php foreach ($pilares as $key => $pilar) : ?>
+                <?php if ($key == 0) : ?>
+                    <div class="card-pilar h-auto w-auto mt-300">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <? elseif ($key == 1) : ?>
+                    <div class="card-pilar h-auto w-auto">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <? elseif ($key == 2) : ?>
+                    <div class="card-pilar h-auto w-auto mt-300">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <? elseif ($key == 3) : ?>
+                    <div class="card-pilar h-auto w-auto ml-581 mt--300">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <?php endif; ?>
+            <?php endforeach ?>
         </div>
     </section>
-    <section class="pt-135 pb-135">
-        <div>
-            <h2>Perfil</h2>
-        </div>
-        <div class="flex">
+    <section class="perfil">
+        <div class="container">
             <div>
-                <?= $detalle_mi ?>
-                <h4>Mision</h4>
-                <p class="p-24"></p>
+                <h2>Perfil</h2>
             </div>
-            <div>
-                <?= $detalle_vi ?>
-                <h4>Vision</h4>
-                <p class="p-24"></p>
+            <div class="flex">
+                <div class="text-center div-mv">
+                    <img src="" alt="">
+                    <h4>Misión</h4>
+                    <p class="p-24 color-white"><?= $detalle_mi ?></p>
+                </div>
+                <div class="text-center div-mv">
+                    <img src="" alt="">
+                    <h4>Visión</h4>
+                    <p class="p-24 color-white"><?= $detalle_vi ?></p>
+                </div>
             </div>
         </div>
     </section>
-    <section class="pt-100 pb-100 flex">
+    <section class="discurso container flex">
         <div>
-            <h2><?= $titulo_dis ?> titulo</h2>
-            <p><?= $discurso ?>bla bla</p>
-            <p><?= $nombre ?>juanito</p>
-            <p><?= $puesto ?>CEO</p>
+            <h2><?= $titulo_dis ?></h2>
+            <p class="p-24"><?= $discurso ?></p>
+            <p class="p-24"><?= $nombre ?></p>
+            <p class="p-24"><?= $puesto ?></p>
         </div>
-        <img src="https://img.freepik.com/vector-gratis/fondo-geometrico-plano_23-2148967370.jpg" class="h-850 w-850" alt="">
+        <img src="<?= $imagen_disc['url']?>" alt="<?= $imagen_disc['alt']?>">
     </section>
 </main>
