@@ -27,9 +27,9 @@
         </div>
     </div>
     <div class="menu-barra">
-        <div>Nosotros</div>
-        <div>Empresas</div>
-        <div>Gobierno corporativo</div>
-        <div>Contacto</div>
+        <a href="<?php echo get_home_url(); ?>/nosotros" class="div-box">Nosotros</a>
+        <a href="<?php echo get_home_url(); ?>/empresas" class="div-box">Empresas</a>
+        <a href="<?php echo get_home_url(); ?>/gobierno-corporativo" class="div-box">Gobierno corporativo</a>
+        <a href="<?php echo get_home_url(); ?>/contacto" class="div-box">Contacto</a>
     </div>
 </div>

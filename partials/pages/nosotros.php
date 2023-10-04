@@ -37,9 +37,9 @@ $puesto = get_field("puesto");
                 </ul>
             </div>
         </div>
-        <div class="div-banner-nosotros bg-white absolute">
-            <h1><?= $titulo_ban ?></h1>
-            <p class="p-24"><?= $texto_ban ?></p>
+        <div class="h-660 w-660 bg-white absolute top-118 left-110 pl-57">
+            <h1 class="p-24 mt-186 mb-34">tttttt <?= $titulo_ban ?></h1>
+            <p>testo testo<br>texto texto <br>testo testo<br>texto texto<?= $texto_ban ?></p>
         </div>
     </section>
     <section class="container py-240">
@@ -75,7 +75,7 @@ $puesto = get_field("puesto");
             <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
         </div>
         <div>
-
+            <?= $pilares ?>
         </div>
     </section>
     <section class="pt-135 pb-135">
