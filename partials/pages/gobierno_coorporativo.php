@@ -9,6 +9,4 @@ $imagen = get_field("imagen_organigrama");
 // POLITICAS
 $politicas = get_field("listado_de_documentos");
 ?>
-<main>
-   <h1>hola gobierno</h1> 
-</main>
+

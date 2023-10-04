@@ -184,8 +184,8 @@ $puesto = get_field("puesto");
             <img src="https://img.freepik.com/foto-gratis/textura-pared-estuco-azul-marino-relieve-decorativo-abstracto-grunge-fondo-color-rugoso-gran-angular_1258-28311.jpg" class="h-full w-full" alt="">
         </div>
         <div class="h-660 w-660 bg-white absolute top-118 left-110 pl-57">
-            <h1 class="p-24 mt-186 mb-34">tttttt <?= $titulo_ban ?></h1>
-            <p>testo testo<br>texto texto <br>testo testo<br>texto texto<?= $texto_ban ?></p>
+            <h1 class="p-24 mt-186 mb-34"> <?= $titulo_ban ?></h1>
+            <p><?= $texto_ban ?></p>
         </div>
     </section>
     <section class="pt-240 pb-240">
@@ -213,7 +213,7 @@ $puesto = get_field("puesto");
             <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
         </div>
         <div>
-            <?= $pilares ?>
+          
         </div>
     </section>
     <section class="pt-135 pb-135">

@@ -30,6 +30,7 @@
     "partials/**/*",
     "public/**/*",
     "templates/**/*",
+    "page-templates/**/*",
     "vendor/**/*",
     "footer.php",
     "404.php",

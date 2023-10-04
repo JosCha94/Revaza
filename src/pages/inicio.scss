@@ -14,10 +14,9 @@
     width: calc(100vw * 287 / var(--width_base));
 }
 .menu-barra{
-    height: calc(100vw * 140 / var(--width_base));
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;
     text-align: center;
     font-family: Tinos;
     font-size: calc(100vw * 32 / var(--width_base));
@@ -25,8 +24,43 @@
     font-weight: 400;
     line-height: calc(100vw * 38 / var(--width_base));
     width: 100%;
-    background-color: var(--revaza-black);
-    display: grid;
-    grid-template-columns: repeat(2, 1fr 1fr);
-    color: #CCA36E;
+    color: #CCA36E ;
+
+    position: absolute;
+    bottom:  calc(100vw * -140 / var(--width_base));
+    
+}
+.div-box{
+    width: 25%;
+}
+.menu-barra .div-box{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--revaza-dark, #1D1B1A);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.25);
+    height: calc(14000vw / var(--width_base));
+    -moz-transition: height 0.5s ease;
+    -webkit-transition: height 0.5s  ease;
+    -o-transition: height 0.5s  ease;
+    transition: height 0.5s  ease;
+}
+.menu-barra a{
+    height: 100%;
+    color: #CCA36E ;
+}
+.menu-barra a:hover{
+    color: inherit !important;
+}
+.menu-barra a:hover{
+    height: calc(100vw * 180 / var(--width_base));
+    background: linear-gradient(180deg, #CCA36E 0%, #906F47 100%);
+    box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.25);
+   overflow: visible;
+   color: var(--revaza-white) !important;
+   
+}
+.container-main{
+    position: relative;
 }
