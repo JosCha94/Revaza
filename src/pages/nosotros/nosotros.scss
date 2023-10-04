@@ -1,0 +1,108 @@
+// BANNER
+
+.banner-nosotros{
+    height: calc(100vw*(1095/var(--width_base)));
+    width: 100%;
+}
+
+.div-banner-nosotros{
+    height: calc(100vw*(660/var(--width_base)));
+    width: calc(100vw*(660/var(--width_base)));
+    left: calc(100vw*(110/var(--width_base)));
+    top: calc(100vw*(230/var(--width_base)));
+    padding-left: calc(100vw*(57/var(--width_base)));
+    h1{
+        margin-top: calc(100vw*(186/var(--width_base)));        
+    }
+    p{
+        margin-top: calc(100vw*(34/var(--width_base)));
+        height: calc(100vw*(190/var(--width_base)));
+        width: calc(100vw*(238/var(--width_base)));
+    }
+}
+
+// SOCIOS
+
+.py-240{
+    padding-top: calc(100vw*(240/var(--width_base)));
+    padding-bottom: calc(100vw*(240/var(--width_base)));
+}
+
+.div-socios{
+    margin-top: calc(100vw*(52/var(--width_base)));
+    display: flex;
+    justify-content: center;
+    gap: calc(100vw*(36/var(--width_base)));
+
+}
+
+
+
+
+
+
+
+.h-462 {
+    height: calc(100vw*(462/var(--width_base)));
+}
+
+.w-462 {
+    width: calc(100vw*(462/var(--width_base)));
+}
+
+.h-131 {
+    height: calc(100vw*(131/var(--width_base)));
+}
+
+.pt-24 {
+    padding-top: calc(100vw*(24/var(--width_base)));
+}
+
+.pb-24 {
+    padding-bottom: calc(100vw*(24/var(--width_base)));
+}
+
+.h-794 {
+    height: calc(100vw*(794/var(--width_base)));
+}
+
+.top-218 {
+    top: calc(100vw*(218/var(--width_base)))
+}
+
+.left-446 {
+    left: calc(100vw*(446/var(--width_base)))
+}
+
+.pt-133 {
+    padding-top: calc(100vw*(133/var(--width_base)))
+}
+
+.pb-133 {
+    padding-bottom: calc(100vw*(133/var(--width_base)))
+}
+.pt-135 {
+    padding-top: calc(100vw*(135/var(--width_base)))
+}
+
+.pb-135 {
+    padding-bottom: calc(100vw*(135/var(--width_base)))
+}
+.pt-100 {
+    padding-top: calc(100vw*(100/var(--width_base)))
+}
+
+.pb-100 {
+    padding-bottom: calc(100vw*(100/var(--width_base)))
+}
+.h-850 {
+    height: calc(100vw*(850/var(--width_base)));
+}
+
+.w-850 {
+    width: calc(100vw*(850/var(--width_base)));
+}
+
+.p-36 {
+    font-size: calc(100vw*(36/var(--width_base)));
+}
