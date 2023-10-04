@@ -1,21 +1,23 @@
 import "./style.scss";
-//import $ from "jquery";
+// @ts-ignore
 jQuery(document).ready(function () {
+    // @ts-ignore
     jQuery(".open-menu").on("click", function () {
+        // @ts-ignore
         jQuery(".overlay").addClass("open");
     });
-
+// @ts-ignore
     jQuery(".close-menu").on("click", function () {
+        // @ts-ignore
         jQuery(".overlay").removeClass("open");
     });
 });
-// Default theme
+
 import "@splidejs/splide/css";
-// or other themes
 import "@splidejs/splide/css/default";
-// or only core styles
 import "@splidejs/splide/css/core";
 import Splide from "@splidejs/splide";
+
 var splideHome = new Splide(".banner-home", {
     type: "fade",
     perPage: 1,
