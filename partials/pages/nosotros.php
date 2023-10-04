@@ -11,8 +11,8 @@ $imagen_ban2 = get_field("imagen_de_fondo");
 // PILARES
 $pilares = get_field("listado_de_pilares");
 // PERFIL
-$detalle_mi = get_field("detalle_mision");
-$detalle_vi = get_field("detalle_vision");
+$detalle_mi = get_field("mision");
+$detalle_vi = get_field("vision");
 // DISCURSO
 $titulo_dis = get_field("titulo");
 $discurso = get_field("discurso");
@@ -119,14 +119,14 @@ $imagen_disc = get_field("imagen");
             </div>
             <div class="flex">
                 <div class="text-center div-mv">
-                    <img src="" alt="">
+                    <<img src="<?= $detalle_mi['imagen_mision']['url'] ?>" class="icon-mv" alt="<?= $detalle_mi['imagen_mision']['alt'] ?>">
                     <h4>Misión</h4>
-                    <p class="p-24 color-white"><?= $detalle_mi ?></p>
+                    <p class="p-24 color-white"><?= $detalle_mi['detalle_mision'] ?></p>
                 </div>
                 <div class="text-center div-mv">
-                    <img src="" alt="">
+                    <img src="<?= $detalle_vi['imagen_vision']['url'] ?>" class="icon-mv" alt="<?= $detalle_vi['imagen_vision']['alt'] ?>">
                     <h4>Visión</h4>
-                    <p class="p-24 color-white"><?= $detalle_vi ?></p>
+                    <p class="p-24 color-white"><?= $detalle_vi['detalle_vision'] ?></p>
                 </div>
             </div>
         </div>
