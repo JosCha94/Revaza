@@ -11,235 +11,133 @@ $imagen_ban2 = get_field("imagen_de_fondo");
 // PILARES
 $pilares = get_field("listado_de_pilares");
 // PERFIL
-$detalle_mi = get_field("detalle_mision");
-$detalle_vi = get_field("detalle_vision");
+$detalle_mi = get_field("mision");
+$detalle_vi = get_field("vision");
 // DISCURSO
 $titulo_dis = get_field("titulo");
 $discurso = get_field("discurso");
 $nombre = get_field("nombre");
 $puesto = get_field("puesto");
+$imagen_disc = get_field("imagen");
 ?>
-<style>
-    .vh100 {
-        height: 100vh;
-    }
-
-    .vw100 {
-        width: 100vh;
-    }
-
-    .p-24 {
-        font-size: calc(100vw*(24/1920));
-    }
-
-    .p-36 {
-        font-size: calc(100vw*(36/1920));
-    }
-
-    .relative {
-        position: relative;
-    }
-
-    .absolute {
-        position: absolute;
-    }
-
-    .h-auto {
-        height: auto;
-    }
-
-    .w-auto {
-        width: auto;
-    }
-
-    .h-full {
-        height: 100%;
-    }
-
-    .w-full {
-        width: 100%;
-    }
-
-    .bg-white {
-        background-color: #FFF;
-    }
-
-    .mr-auto {
-        margin-right: auto;
-    }
-
-    .ml-auto {
-        margin-left: auto;
-    }
-
-    .text-center {
-        text-align: center;
-    }
-.flex{
-    display: flex;
-}
-    /* /////////// */
-
-    .mt-186 {
-        margin-top: calc(100vw*(186/1920));
-    }
-
-    .mb-34 {
-        margin-bottom: calc(100vw*(34/1920));
-    }
-
-    .h-660 {
-        height: calc(100vw*(660/1920));
-    }
-
-    .w-660 {
-        width: calc(100vw*(660/1920));
-    }
-
-    .top-118 {
-        top: calc(100vw*(118/1920))
-    }
-
-    .left-110 {
-        left: calc(100vw*(110/1920))
-    }
-
-    .pl-57 {
-        padding-left: calc(100vw*(57/1920))
-    }
-
-    .pt-240 {
-        padding-top: calc(100vw*(240/1920))
-    }
-
-    .pb-240 {
-        padding-bottom: calc(100vw*(240/1920))
-    }
-
-    .h-462 {
-        height: calc(100vw*(462/1920));
-    }
-
-    .w-462 {
-        width: calc(100vw*(462/1920));
-    }
-
-    .h-131 {
-        height: calc(100vw*(131/1920));
-    }
-
-    .pt-24 {
-        padding-top: calc(100vw*(24/1920));
-    }
-
-    .pb-24 {
-        padding-bottom: calc(100vw*(24/1920));
-    }
-
-    .h-794 {
-        height: calc(100vw*(794/1920));
-    }
-
-    .top-218 {
-        top: calc(100vw*(218/1920))
-    }
-
-    .left-446 {
-        left: calc(100vw*(446/1920))
-    }
-
-    .pt-133 {
-        padding-top: calc(100vw*(133/1920))
-    }
-
-    .pb-133 {
-        padding-bottom: calc(100vw*(133/1920))
-    }
-    .pt-135 {
-        padding-top: calc(100vw*(135/1920))
-    }
-
-    .pb-135 {
-        padding-bottom: calc(100vw*(135/1920))
-    }
-    .pt-100 {
-        padding-top: calc(100vw*(100/1920))
-    }
-
-    .pb-100 {
-        padding-bottom: calc(100vw*(100/1920))
-    }
-    .h-850 {
-        height: calc(100vw*(850/1920));
-    }
-
-    .w-850 {
-        width: calc(100vw*(850/1920));
-    }
-
-</style>
 <main>
     <section class="relative">
-        <div class="h-auto; w-auto;">
-            <img src="https://img.freepik.com/foto-gratis/textura-pared-estuco-azul-marino-relieve-decorativo-abstracto-grunge-fondo-color-rugoso-gran-angular_1258-28311.jpg" class="h-full w-full" alt="">
+        <div id="banner_nosotros" class="splide h-auto w-auto">
+            <div class="splide__track">
+                <ul class="splide__list">
+                    <?php foreach ($imagenes_ban as $imagen) : ?>
+                        <li class="splide__slide">
+                            <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
+                        </li>
+                    <?php endforeach ?>
+                </ul>
+            </div>
         </div>
-        <div class="h-660 w-660 bg-white absolute top-118 left-110 pl-57">
-            <h1 class="p-24 mt-186 mb-34"> <?= $titulo_ban ?></h1>
-            <p><?= $texto_ban ?></p>
+        <div class="div-banner-nosotros bg-white absolute">
+            <h1><?= $titulo_ban ?></h1>
+            <p class="p-24"><?= $texto_ban ?></p>
         </div>
     </section>
-    <section class="pt-240 pb-240">
+    <section class="container py-240">
         <h2>SOCIOS</h2>
-        <div class="mr-auto ml-auto ">
-            <div class="h-auto w-auto">
-                <img src="https://img.freepik.com/vector-gratis/fondo-geometrico-plano_23-2148967370.jpg" class="h-462 w-462" alt="">
-                <div class="h-131 w-462 pt-24 pb-24 text-center" style="background:#cca36e">
-                    <h3>NOMBRE</h3>
-                    <p>ouesto ouesto</p>
+        <div class="div-socios">
+            <?php foreach ($socios as $socio) : ?>
+                <div class="card-socio h-auto w-auto">
+                    <img src="<?= $socio['imagen']['url'] ?>" alt="<?= $socio['imagen']['alt'] ?>">
+                    <div class="div-card text-center">
+                        <h3 class="color-white"><?= $socio['nombre'] ?></h3>
+                        <p class="color-white p-24"><?= $socio['puesto'] ?></p>
+                        <a href="<?= $socio['linkedin'] ?>" target="_blank">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M2 0C0.895431 0 0 0.895431 0 2V30C0 31.1046 0.895431 32 2 32H30C31.1046 32 32 31.1046 32 30V2C32 0.895431 31.1046 0 30 0H2ZM27.3745 18.1V27.375H22.492V18.7475C22.492 18.0977 22.2339 17.4746 21.7744 17.0151C21.315 16.5556 20.6918 16.2975 20.042 16.2975C18.6945 16.2975 17.6095 17.4 17.6095 18.7475V27.375H12.727V12.7275H17.6095V14.67C18.4495 13.305 20.182 12.395 21.6695 12.395C23.1826 12.395 24.6337 12.9961 25.7036 14.066C26.7735 15.1359 27.3745 16.587 27.3745 18.1ZM9.11843 9.11891C8.56707 9.67027 7.81927 9.98002 7.03953 9.98002C5.41203 9.98002 4.08203 8.66752 4.08203 7.04002C4.08203 6.25564 4.39362 5.50339 4.94826 4.94875C5.5029 4.39411 6.25515 4.08252 7.03953 4.08252C8.66703 4.08252 9.97953 5.41252 9.97953 7.04002C9.97953 7.81976 9.66978 8.56756 9.11843 9.11891ZM9.47203 12.7275V27.375H4.62453V12.7275H9.47203Z" fill="white" />
+                            </svg>
+
+                        </a>
+
+                    </div>
+                </div>
+            <?php endforeach ?>
+        </div>
+    </section>
+    <section class="relative h-auto w-auto banner2">
+        <img src="<?= $imagen_ban2['url'] ?>" alt="<?= $imagen_ban2['alt'] ?>">
+        <div class="p-36 absolute color-white texto-div text-center">
+            <?= $texto_ban2 ?>
+        </div>
+    </section>
+    <section class="pilares container">
+        <div class="texto-pilar">
+            <h2>NUESTROS PILARES</h2>
+            <p class="p-24">Somos un grupo empresarial comprometido con la aceleración del crecimiento económico del país y de nuestra gent</p>
+        </div>
+        <div class="div-pilares">
+            <?php foreach ($pilares as $key => $pilar) : ?>
+                <?php if ($key == 0) : ?>
+                    <div class="card-pilar h-auto w-auto mt-300">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <? elseif ($key == 1) : ?>
+                    <div class="card-pilar h-auto w-auto">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <? elseif ($key == 2) : ?>
+                    <div class="card-pilar h-auto w-auto mt-300">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <? elseif ($key == 3) : ?>
+                    <div class="card-pilar h-auto w-auto ml-581 mt--300">
+                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                        <div class="div-card text-center">
+                            <h4><?= $pilar['nombre'] ?></h4>
+                            <p class="color-white p-24"><?= $pilar['detalle'] ?></p>
+
+                        </div>
+                    </div>
+                <?php endif; ?>
+            <?php endforeach ?>
+        </div>
+    </section>
+    <section class="perfil">
+        <div class="container">
+            <div>
+                <h2>Perfil</h2>
+            </div>
+            <div class="flex">
+                <div class="text-center div-mv">
+                    <<img src="<?= $detalle_mi['imagen_mision']['url'] ?>" class="icon-mv" alt="<?= $detalle_mi['imagen_mision']['alt'] ?>">
+                    <h4>Misión</h4>
+                    <p class="p-24 color-white"><?= $detalle_mi['detalle_mision'] ?></p>
+                </div>
+                <div class="text-center div-mv">
+                    <img src="<?= $detalle_vi['imagen_vision']['url'] ?>" class="icon-mv" alt="<?= $detalle_vi['imagen_vision']['alt'] ?>">
+                    <h4>Visión</h4>
+                    <p class="p-24 color-white"><?= $detalle_vi['detalle_vision'] ?></p>
                 </div>
             </div>
         </div>
     </section>
-    <section class="relative h-auto w-auto">
-        <img src="https://img.freepik.com/foto-gratis/textura-pared-estuco-azul-marino-relieve-decorativo-abstracto-grunge-fondo-color-rugoso-gran-angular_1258-28311.jpg" class="h-794 w-full" alt="">
-        <div class="p-36 absolute top-218 left-446">
-            <?= $texto_ban2 ?>
-            <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
-        </div>
-    </section>
-    <section class="pt-133 pb-133">
+    <section class="discurso container flex">
         <div>
-            <h2>NUESTROS PILARES</h2>
-            <p>testo testo<br>texto texto <br>testo testo<br>texto texto</p>
+            <h2><?= $titulo_dis ?></h2>
+            <p class="p-24"><?= $discurso ?></p>
+            <p class="p-24"><?= $nombre ?></p>
+            <p class="p-24"><?= $puesto ?></p>
         </div>
-        <div>
-          
-        </div>
-    </section>
-    <section class="pt-135 pb-135">
-        <div>
-            <h2>Perfil</h2>
-        </div>
-        <div class="flex">
-            <div>
-            <?= $detalle_mi ?>
-            <h4>Mision</h4>
-            <p class="p-24"></p>
-            </div>
-            <div>
-            <?= $detalle_vi ?>
-            <h4>Vision</h4>
-            <p class="p-24"></p>
-            </div>
-        </div>
-    </section>
-    <section class="pt-100 pb-100 flex">
-        <div>
-            <h2><?= $titulo_dis ?> titulo</h2>
-            <p><?= $discurso ?>bla bla</p>
-            <p><?= $nombre ?>juanito</p>
-            <p><?= $puesto ?>CEO</p>
-        </div>
-        <img src="https://img.freepik.com/vector-gratis/fondo-geometrico-plano_23-2148967370.jpg" class="h-850 w-850" alt="">
+        <img src="<?= $imagen_disc['url']?>" alt="<?= $imagen_disc['alt']?>">
     </section>
 </main>
