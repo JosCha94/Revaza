@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@splidejs/splide": "^4.1.4",
+    "jquery": "^3.7.1",
     "@splidejs/splide-extension-auto-scroll": "^0.5.3",
     "sass": "^1.57.1"
   },
