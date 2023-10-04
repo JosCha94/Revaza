@@ -133,7 +133,10 @@
 .icon-mv{
     height: calc(100vw*(200/var(--width_base)));
     width: calc(100vw*(200/var(--width_base)));
-    margin-bottom: calc(100vw*(50/var(--width_base)));;
+    margin-bottom: calc(100vw*(40/var(--width_base)));;
+}
+.mt-40{
+    margin-top: calc(100vw*(40/var(--width_base)));
 }
 // DISCURSO
 

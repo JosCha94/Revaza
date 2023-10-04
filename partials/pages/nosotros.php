@@ -121,12 +121,12 @@ $imagen_disc = get_field("imagen");
                 <div class="text-center div-mv">
                     <<img src="<?= $detalle_mi['imagen_mision']['url'] ?>" class="icon-mv" alt="<?= $detalle_mi['imagen_mision']['alt'] ?>">
                     <h4>Misión</h4>
-                    <p class="p-24 color-white"><?= $detalle_mi['detalle_mision'] ?></p>
+                    <p class="p-24 color-white mt-40"><?= $detalle_mi['detalle_mision'] ?></p>
                 </div>
                 <div class="text-center div-mv">
                     <img src="<?= $detalle_vi['imagen_vision']['url'] ?>" class="icon-mv" alt="<?= $detalle_vi['imagen_vision']['alt'] ?>">
                     <h4>Visión</h4>
-                    <p class="p-24 color-white"><?= $detalle_vi['detalle_vision'] ?></p>
+                    <p class="p-24 color-white mt-40"><?= $detalle_vi['detalle_vision'] ?></p>
                 </div>
             </div>
         </div>
