@@ -1,0 +1,46 @@
+.contacto {
+    background-color: var(--revaza-black);
+    height: auto;
+}
+
+.sec-c1 {
+    padding-top: calc(100vw*(295/var(--width_base)));
+
+    .form {
+        margin-top: calc(100vw*(68/var(--width_base)));
+        width: calc(100vw*(1093/var(--width_base)));
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+
+        p {
+
+            color: var(--revaza-white)
+        }
+        input{
+            width: 100%;
+        }
+        input[type="submit"]{
+            background-color: var(--revaza-brown);
+        }
+    }
+}
+
+.sec-c2 {
+    margin-top: calc(100vw*(135/var(--width_base)));
+    padding-bottom: calc(100vw*(175/var(--width_base)));
+    .redes{
+        display: flex;
+        justify-content: center;
+        gap: calc(100vw*(24/var(--width_base)));
+        a{
+            width: calc(100vw*(32/var(--width_base)));
+            height: calc(100vw*(32/var(--width_base)));
+            margin-top: calc(100vw*(24/var(--width_base)));
+            svg{
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+}

@@ -1,5 +1,5 @@
 <?php
-// BANNER
+// POLITICAS DE PRIVACIDAD
 $titulo = get_field("titulo");
 $texto = get_field("texto");
 $contenido = get_field("contenido");
