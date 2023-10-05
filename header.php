@@ -19,7 +19,7 @@
     <div class="navbar">
       <div class="container">
         <a href="<?php echo get_home_url(); ?>/">
-          <img class="logo" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/CorpRevazaLogoBiselado-1.webp" alt="Foss Logo" />
+          <img class="logo" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/CorpRevazaLogoBiselado-1.webp" alt="Logo" />
         </a>
         <div class="navbar-buttons">
           <!-- <span><img class="open-menu" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/Group-5.png" alt="" /></span> -->

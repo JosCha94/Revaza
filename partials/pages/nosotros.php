@@ -119,7 +119,7 @@ $imagen_disc = get_field("imagen");
             </div>
             <div class="flex">
                 <div class="text-center div-mv">
-                    <<img src="<?= $detalle_mi['imagen_mision']['url'] ?>" class="icon-mv" alt="<?= $detalle_mi['imagen_mision']['alt'] ?>">
+                    <img src="<?= $detalle_mi['imagen_mision']['url'] ?>" class="icon-mv" alt="<?= $detalle_mi['imagen_mision']['alt'] ?>">
                     <h4>Misión</h4>
                     <p class="p-24 color-white mt-40"><?= $detalle_mi['detalle_mision'] ?></p>
                 </div>
