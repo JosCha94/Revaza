@@ -8,8 +8,9 @@ $telefono = get_field('telefono', 139);
 $direccion = get_field('direccion', 139);
 $linkedin = get_field('link_linkedin', 139);
 $facebook = get_field('link_facebbok', 139);
+
 ?>
-<div class="footer container-main ">
+<div class="footer container-main">
     <img class="logo-footer" src="<?php echo $logo['url'] ?>" alt="">
     <div class="out-footer">
         <div class="into-footer">

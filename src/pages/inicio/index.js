@@ -13,3 +13,4 @@ if ($('#banner-home').length > 0) {
     });
     splideHome.mount();
 }
+

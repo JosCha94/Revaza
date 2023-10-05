@@ -68,19 +68,19 @@ h2{
 h3{
     color: var( --revaza-brown);
     font-family: Tinos;
-    font-size: calc(100vw*(40/var(--width_base)));
+    font-size: cal(40);
     font-style: normal;
     font-weight: 700;
-    line-height: calc(100vw*(48/var(--width_base)));
+    line-height: cal(48);
     margin-bottom: 0px !important;
 }
 h4{
     color: var(--revaza-brown);
     font-family: Tinos;
-    font-size: calc(100vw*(32/var(--width_base)));
+    font-size: cal(32);
     font-style: normal;
     font-weight: 700;
-    line-height: calc(100vw*(38/var(--width_base)));
+    line-height: cal(38);
     margin-bottom: 0px !important;
 }
 .p-24{
@@ -141,4 +141,7 @@ h4{
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
+.mb-menos-140{
+    margin-bottom: cal(-140);
 }
