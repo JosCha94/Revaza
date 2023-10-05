@@ -1,0 +1,138 @@
+.box-empresas{
+    width: 100%;
+    height: auto;
+    display: flex;
+    background-color: #fff;
+    padding-top: calc(100vw * (134 / var(--width_base)));
+    padding-left: calc(100vw * (126 / var(--width_base)));
+    padding-bottom: calc(100vw * (120 / var(--width_base)));
+    padding-right: calc(100vw * (126 / var(--width_base)));
+    margin-bottom: calc(100vw * (24 / var(--width_base)));;
+}
+.texto-empresa, .logo-empresa{
+    width: 50%;
+}
+.img-banners-2 {
+    width: 100%;
+    height: calc(100vw * (831 / var(--width_base)));
+    background-position: top !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    position: relative;
+}
+.box-white{
+    width: calc(100vw * 660 / var(--width_base));
+    height: calc(100vw * 660 / var(--width_base));   
+    background-color: var(--revaza-white);
+    padding-top: calc(100vw * 186 / var(--width_base));
+    padding-left: calc(100vw * 57 / var(--width_base));
+    padding-right: calc(100vw * 208 / var(--width_base));
+    position: absolute;
+    bottom: calc(100vw * -57 / var(--width_base));
+    left: calc(100vw * 110 / var(--width_base));
+    z-index: 1;
+}
+.box-white p{
+    color: var(--revaza-brown);
+    font-family: Lato;
+    font-size: calc(100vw * 24 / var(--width_base));
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+
+}
+.box-white h1{
+    margin-bottom: calc(100vw * 32 / var(--width_base)) !important;
+}
+.section-empresas{
+    position: relative;
+}
+.row-slider{
+    width: 100%;
+    height: calc(100vw * 260 / var(--width_base));
+    background: var(--revaza-semi-black);
+    box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.row-slider-div{
+    width: 25%;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.logo-d{
+    transition: all 1s ease-in;
+}
+.logo-d{
+    display: none;
+}
+.logo-b:hover  ~ .logo-d{
+    display: block !important;
+}
+.logo-b:hover{
+    display: none;
+}
+.list-empresas{
+    background: var(--revaza-semi-black);
+    padding-top: calc(100vw * 112 / var(--width_base));
+    padding-bottom: calc(100vw * 112 / var(--width_base));
+}
+.title-empresa{
+    color: #B28D5D;
+    font-family: Tinos;
+    font-size: calc(100vw * 60 / var(--width_base));
+    font-style: normal;
+    font-weight: 700;
+    line-height: calc(100vw * 72 / var(--width_base));
+    margin-bottom: calc(100vw * 12 / var(--width_base));
+}
+.subtitle-empresa{
+    width: calc(100vw * 448 / var(--width_base));
+    color: #000;
+    font-family: Lato;
+    font-size: calc(100vw * 24 / var(--width_base));
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+}
+.btn-ir{
+    display: flex;
+    width: calc(100vw * 218 / var(--width_base));
+    height: calc(100vw * 60 / var(--width_base));
+    justify-content: center;
+    align-items: center;
+    background: var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-family: Lato;
+    font-size: calc(100vw * 22 / var(--width_base));
+    font-style: normal;
+    font-weight: 400;
+    line-height: calc(100vw * 26 / var(--width_base));
+    gap: calc(100vw * 24 / var(--width_base));
+}
+.btn-ir:hover{
+    color: white;
+}
+.btn-ir svg{
+    width: calc(100vw * 21 / var(--width_base));
+    height: calc(100vw * 21 / var(--width_base));
+}
+.logo-empresa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box-empresas:nth-child(even){
+    flex-direction: row-reverse;
+}
+.logo-empresa img{
+    width: calc(100vw * 421 / var(--width_base));
+    height: auto;
+}
