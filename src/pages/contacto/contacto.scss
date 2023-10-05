@@ -13,11 +13,16 @@
         margin-left: auto;
         margin-right: auto;
 
-        p {
+        p label {
             color: var(--revaza-white);
-            margin-bottom: cal(5) !important;
-            margin-top: cal(20);
+            font-family: Lato;
+            font-size: cal(28);
+            font-style: normal;
+            font-weight: 600;
+            line-height: cal(50);
+            margin-bottom: 0px !important;
         }
+
         input{
             width: 100%;
         }
