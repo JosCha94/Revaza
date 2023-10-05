@@ -23,7 +23,7 @@
         color: var(--revaza-black);
     }
 
-    span {
+    em {
         font-family: Lato;
         font-size: calc(100vw*(24/var(--width_base)));
         font-style: normal;
@@ -31,7 +31,7 @@
         line-height: calc(100vw*(60/var(--width_base)));
         margin-bottom: 0px !important;
     }
-    span:before {
+    em:before {
         content: "\2022"; /* Código para el círculo • */
         display: inline-block;
         width: 1em; /* Ancho del círculo */
