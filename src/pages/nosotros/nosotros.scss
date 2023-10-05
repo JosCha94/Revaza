@@ -1,59 +1,58 @@
 // BANNER
 
 .banner-nosotros {
-    height: calc(100vw*(1095/var(--width_base)));
+    height: cal(1095);
     width: 100%;
 }
 
 .div-banner-nosotros {
-    height: calc(100vw*(660/var(--width_base)));
-    width: calc(100vw*(660/var(--width_base)));
-    left: calc(100vw*(110/var(--width_base)));
-    top: calc(100vw*(230/var(--width_base)));
-    padding-left: calc(100vw*(57/var(--width_base)));
-
+    height: cal(660);
+    width: cal(660);
+    left: cal(110);
+    top: cal(230);
+    padding-left: cal(57);
     h1 {
-        margin-top: calc(100vw*(186/var(--width_base)));
+        margin-top: cal(186);
     }
 
     p {
-        margin-top: calc(100vw*(34/var(--width_base)));
-        height: calc(100vw*(190/var(--width_base)));
-        width: calc(100vw*(238/var(--width_base)));
+        margin-top: cal(34);
+        height: cal(190);
+        width: cal(238);
     }
 }
 
 // SOCIOS
 
 .py-240 {
-    padding-top: calc(100vw*(240/var(--width_base)));
-    padding-bottom: calc(100vw*(240/var(--width_base)));
+    padding-top: cal(240);
+    padding-bottom: cal(240);
 }
 
 .div-socios {
-    margin-top: calc(100vw*(52/var(--width_base)));
+    margin-top: cal(52);
     display: flex;
     justify-content: center;
-    gap: calc(100vw*(36/var(--width_base)));
+    gap: cal(36);
 
     .card-socio {
         img {
-            width: calc(100vw*(462/var(--width_base)));
-            height: calc(100vw*(462/var(--width_base)));
+            width: cal(462);
+            height: cal(462);
         }
 
         .div-card {
-            width: calc(100vw*(462/var(--width_base)));
-            height: calc(100vw*(192/var(--width_base)));
-            padding-bottom: calc(100vw*(24/var(--width_base)));
-            padding-top: calc(100vw*(24/var(--width_base)));
+            width: cal(462);
+            height: cal(192);
+            padding-bottom: cal(24);
+            padding-top: cal(24);
             background-color: var(--revaza-brown);
 
             a {
                 svg {
-                    margin-top: calc(100vw*(24/var(--width_base)));
-                    width: calc(100vw*(32/var(--width_base)));
-                    height: calc(100vw*(32/var(--width_base)));
+                    margin-top: cal(24);
+                    width: cal(32);
+                    height: cal(32);
                 }
             }
         }
@@ -64,22 +63,22 @@
 // BANNER 2
 .banner2 {
     img {
-        height: calc(100vw*(794/var(--width_base)));
+        height: cal(794);
         width: 100%;
     }
 
     div {
-        top: calc(100vw*(260/var(--width_base)));
-        left: calc(100vw*(426/var(--width_base)));
-        width: calc(100vw*(1015/var(--width_base)))
+        top: cal(260);
+        left: cal(426);
+        width: cal(1015);
     }
 }
 
 // PILARES
 
 .pilares{
-    padding-top: calc(100vw*(133/var(--width_base)));
-    padding-bottom: calc(100vw*(133/var(--width_base)));
+    padding-top: cal(133);
+    padding-bottom: cal(133);
     .texto-pilar{
         width: 50%;
     }
@@ -88,93 +87,93 @@
 .div-pilares{
     display: flex;
     flex-wrap: wrap;
-    gap:calc(100vw*(43/var(--width_base)));
-    margin-top:calc(100vw*(35/var(--width_base)));
+    gap:cal(43);
+    margin-top:cal(35);
     .card-pilar{
-        width: calc(100vw*(538/var(--width_base)));
+        width: cal(538);
         height: auto;
         img{
-            width: calc(100vw*(538/var(--width_base)));
-            height: calc(100vw*(361/var(--width_base)));
+            width: cal(538);
+            height: cal(361);
         }
         .div-card{
-            padding-top: calc(100vw*(52/var(--width_base)));
-            padding-bottom: calc(100vw*(52/var(--width_base)));
-            padding-right: calc(100vw*(32/var(--width_base)));
-            padding-left: calc(100vw*(32/var(--width_base)));
+            padding-top: cal(52);
+            padding-bottom: cal(52);
+            padding-right: cal(32);
+            padding-left: cal(32);
             background-color:var(--revaza-dark) ;
             p{
-                margin-top:calc(100vw*(24/var(--width_base)));
+                margin-top:cal(24);
             }
         }
     }
 }
 
 .mt-300{
-    margin-top: calc(100vw*(300/var(--width_base)));
+    margin-top: cal(300);
 }
 .ml-581{
-    margin-left: calc(100vw*(581/var(--width_base)));
+    margin-left: cal(581);
 }
 .mt--300{
-    margin-top: calc(100vw*(-300/var(--width_base)));
+    margin-top: cal(-300);
 }
 
 
 // PERFIL
 .perfil{
-    padding-top: calc(100vw*(135/var(--width_base)));
-    padding-bottom: calc(100vw*(135/var(--width_base)));
+    padding-top: cal(135);
+    padding-bottom: cal(135);
     background-color:var(--revaza-dark) ;
 }
 .div-mv{
-    padding-left: calc(100vw*(50/var(--width_base)));
-    padding-right: calc(100vw*(50/var(--width_base)));
-    margin-top: calc(100vw*(72/var(--width_base)));
+    padding-left: cal(50);
+    padding-right: cal(50);
+    margin-top: cal(72);
 }
 .icon-mv{
-    height: calc(100vw*(200/var(--width_base)));
-    width: calc(100vw*(200/var(--width_base)));
-    margin-bottom: calc(100vw*(40/var(--width_base)));;
+    height: cal(200);
+    width: cal(200);
+    margin-bottom: cal(40);
 }
 .mt-40{
-    margin-top: calc(100vw*(40/var(--width_base)));
+    margin-top: cal(40);
 }
 // DISCURSO
 
 .discurso{
-    padding-top: calc(100vw*(100/var(--width_base)));
-    padding-bottom: calc(100vw*(100/var(--width_base)));
+    padding-top: cal(100);
+    padding-bottom: cal(100);
     div{
         width: 50%;
     }
     div:first-child{
-        padding-right: calc(100vw*(80/var(--width_base)));
-        padding-top: calc(100vw*(250/var(--width_base)));
+        padding-right: cal(80);
+        padding-top: cal(250);
         p{
-            margin-top: calc(100vw*(24/var(--width_base)));
+            margin-top: cal(24);
         }
     }
     img{
-        width: calc(100vw*(850/var(--width_base)));
-        height: calc(100vw*(850/var(--width_base)));
+        width: cal(850);
+        height: cal(850);
     }
 }
 
 .p-20 {
     font-family: Lato;
-    font-size: calc(100vw*(20/var(--width_base)));
+    font-size: cal(20);
     font-style: normal;
     font-weight: 300;
-    line-height: calc(100vw*(24/var(--width_base)));
+    line-height: cal(24);
     margin-bottom: 0px !important;
 }
 .p-36 {
     font-family: Lato;
-    font-size: calc(100vw*(36/var(--width_base)));
+    font-size: cal(36);
     font-style: normal;
     font-weight: 300;
-    line-height: calc(100vw*(40/var(--width_base)));
+    line-height: cal(40);
     margin-bottom: 0px !important;
 }
 .flex-col{

@@ -4,19 +4,19 @@
 }
 
 .sec-c1 {
-    padding-top: calc(100vw*(295/var(--width_base)));
+    padding-top: cal(295);
 
     .form {
-        margin-top: calc(100vw*(68/var(--width_base)));
-        width: calc(100vw*(1093/var(--width_base)));
+        margin-top: cal(68);
+        width: cal(1093);
         height: auto;
         margin-left: auto;
         margin-right: auto;
 
         p {
             color: var(--revaza-white);
-            margin-bottom: calc(100vw*(5/var(--width_base))) !important;
-            margin-top: calc(100vw*(20/var(--width_base)));
+            margin-bottom: cal(5) !important;
+            margin-top: cal(20);
         }
         input{
             width: 100%;
@@ -28,16 +28,16 @@
 }
 
 .sec-c2 {
-    margin-top: calc(100vw*(135/var(--width_base)));
-    padding-bottom: calc(100vw*(175/var(--width_base)));
+    margin-top: cal(135);
+    padding-bottom: cal(175);
     .redes{
         display: flex;
         justify-content: center;
-        gap: calc(100vw*(24/var(--width_base)));
+        gap: cal(24);
         a{
-            width: calc(100vw*(32/var(--width_base)));
-            height: calc(100vw*(32/var(--width_base)));
-            margin-top: calc(100vw*(24/var(--width_base)));
+            width: cal(32);
+            height: cal(32);
+            margin-top: cal(24);
             svg{
                 width: 100%;
                 height: 100%;

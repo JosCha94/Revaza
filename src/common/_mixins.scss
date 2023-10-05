@@ -1,0 +1,6 @@
+@function cal($number: 0) {
+  @return calc(100vw * ($number / var(--width_base)));
+}
+
+
+
