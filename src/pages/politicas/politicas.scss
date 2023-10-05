@@ -1,0 +1,45 @@
+.sec-p1 {
+    padding-top: cal(295);
+
+    div {
+        margin-top: cal(24);
+        ;
+    }
+
+}
+
+.sec-p2 {
+    margin-top: cal(50);
+    margin-bottom: cal(120);
+
+    h4 {
+        font-family: Lato;
+        font-size: cal(24);
+        font-style: normal;
+        font-weight: 700;
+        line-height: cal(28);
+        margin-top: cal(24) !important;
+        margin-bottom: cal(24) !important;
+        color: var(--revaza-black);
+    }
+
+    em {
+        font-family: Lato;
+        font-size: cal(24);
+        font-style: normal;
+        font-weight: 600;
+        line-height: cal(60);
+        margin-bottom: 0px !important;
+    }
+    em:before {
+        content: "\2022"; /* Código para el círculo • */
+        display: inline-block;
+        width: 1em; /* Ancho del círculo */
+        margin-right: cal(1);
+        margin-left: cal(10);
+    }
+}
+
+.text-justify {
+    text-align: justify;
+}
