@@ -14,8 +14,9 @@
         margin-right: auto;
 
         p {
-
-            color: var(--revaza-white)
+            color: var(--revaza-white);
+            margin-bottom: calc(100vw*(5/var(--width_base))) !important;
+            margin-top: calc(100vw*(20/var(--width_base)));
         }
         input{
             width: 100%;

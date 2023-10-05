@@ -20,7 +20,7 @@ $nombre = get_field("nombre");
 $puesto = get_field("puesto");
 $imagen_disc = get_field("imagen");
 ?>
-<main>
+<main class="mb-menos-140">
     <section class="relative">
         <div id="banner_nosotros" class="splide h-auto w-auto">
             <div class="splide__track">

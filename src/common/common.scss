@@ -141,3 +141,6 @@ h4{
     justify-content: space-between;
     align-items: center;
 }
+.mb-menos-140{
+    margin-bottom: calc(100vw*(-140/var(--width_base)));
+}

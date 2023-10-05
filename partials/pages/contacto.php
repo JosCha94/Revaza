@@ -6,7 +6,7 @@ $titulo_redes = get_field("titulo_redes");
 $redes = get_field("redes");
 ?>
 
-<main class="contacto">
+<main class="contacto mb-menos-140">
     <section class="sec-c1 text-justify container">
         <h1 class="text-center color-white"><?= $titulo ?></h1>
         <div class="form">
