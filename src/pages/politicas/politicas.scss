@@ -1,0 +1,45 @@
+.sec-p1 {
+    padding-top: calc(100vw*(295/var(--width_base)));
+
+    div {
+        margin-top: calc(100vw*(24/var(--width_base)));
+        ;
+    }
+
+}
+
+.sec-p2 {
+    margin-top: calc(100vw*(50/var(--width_base)));
+    margin-bottom: calc(100vw*(120/var(--width_base)));
+
+    h4 {
+        font-family: Lato;
+        font-size: calc(100vw*(24/var(--width_base)));
+        font-style: normal;
+        font-weight: 700;
+        line-height: calc(100vw*(28/var(--width_base)));
+        margin-top: calc(100vw*(24/var(--width_base))) !important;
+        margin-bottom: calc(100vw*(24/var(--width_base))) !important;
+        color: var(--revaza-black);
+    }
+
+    span {
+        font-family: Lato;
+        font-size: calc(100vw*(24/var(--width_base)));
+        font-style: normal;
+        font-weight: 600;
+        line-height: calc(100vw*(60/var(--width_base)));
+        margin-bottom: 0px !important;
+    }
+    span:before {
+        content: "\2022"; /* Código para el círculo • */
+        display: inline-block;
+        width: 1em; /* Ancho del círculo */
+        margin-right: calc(100vw*(1/var(--width_base)));
+        margin-left: calc(100vw*(10/var(--width_base))); 
+    }
+}
+
+.text-justify {
+    text-align: justify;
+}

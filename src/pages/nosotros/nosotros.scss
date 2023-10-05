@@ -97,9 +97,11 @@
             width: calc(100vw*(538/var(--width_base)));
             height: calc(100vw*(361/var(--width_base)));
         }
-        div{
+        .div-card{
             padding-top: calc(100vw*(52/var(--width_base)));
             padding-bottom: calc(100vw*(52/var(--width_base)));
+            padding-right: calc(100vw*(32/var(--width_base)));
+            padding-left: calc(100vw*(32/var(--width_base)));
             background-color:var(--revaza-dark) ;
             p{
                 margin-top:calc(100vw*(24/var(--width_base)));
@@ -159,7 +161,23 @@
     }
 }
 
-
+.p-20 {
+    font-family: Lato;
+    font-size: calc(100vw*(20/var(--width_base)));
+    font-style: normal;
+    font-weight: 300;
+    line-height: calc(100vw*(24/var(--width_base)));
+    margin-bottom: 0px !important;
+}
 .p-36 {
+    font-family: Lato;
     font-size: calc(100vw*(36/var(--width_base)));
+    font-style: normal;
+    font-weight: 300;
+    line-height: calc(100vw*(40/var(--width_base)));
+    margin-bottom: 0px !important;
+}
+.flex-col{
+    display: flex;
+    flex-direction: column;
 }
