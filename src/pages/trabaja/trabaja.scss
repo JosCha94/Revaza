@@ -30,6 +30,11 @@
         input{
             width: 100%;
         }
+        input[type="file"]{
+            background-color: #FCFCFC;
+            padding-top: cal(15);
+            padding-bottom: cal(15);
+        }
         input[type="submit"]{
             background-color: var(--revaza-brown);
         }
@@ -54,3 +59,4 @@
         }
     }
 }
+
