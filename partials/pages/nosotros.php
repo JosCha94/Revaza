@@ -156,9 +156,9 @@ $imagen_disc = get_field("imagen");
     <section class="sec-discurso container">
         <div>
             <h2><?= $titulo_dis ?></h2>
-            <p class="p-24"><?= $discurso ?></p>
-            <p class="p-24"><?= $nombre ?></p>
-            <p class="p-24"><?= $puesto ?></p>
+            <p class="p-24 p-discurso"><?= $discurso ?></p>
+            <p class="p-24 p-np"><?= $nombre ?></p>
+            <p class="p-24 p-np"><?= $puesto ?></p>
         </div>
         <img src="<?= $imagen_disc['url'] ?>" alt="<?= $imagen_disc['alt'] ?>">
     </section>

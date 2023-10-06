@@ -29,6 +29,10 @@
 
     position: absolute;
     bottom:  calc(100vw * -140 / var(--width_base));
+    @media (max-width: 768px) {
+        display: none;
+
+    }
     
 }
 .div-box{

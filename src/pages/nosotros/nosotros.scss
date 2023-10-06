@@ -231,6 +231,10 @@
     padding-top: cal(135);
     padding-bottom: cal(135);
     background-color: var(--revaza-dark);
+    @media (max-width: 768px) {
+        padding-top: cal(77);
+    padding-bottom: cal(88);
+    }
 }
 
 .div-perfil {
@@ -269,6 +273,7 @@
     display: flex;
     @media (max-width: 768px) {
         flex-direction: column;
+        padding-top: cal(70);
     }
 
     div{
@@ -277,14 +282,23 @@
         width: 50%;
         @media (max-width: 768px) {
             padding-right: cal(0);
-            padding-top: cal(60);
+            padding-top: cal(0);
             width: 100%;
         }
 
-        p {
+        .p-discurso {
             margin-top: cal(24);
+            margin-bottom: cal(24) !important;
             @media (max-width: 768px) {
                 font-size: cal(18);
+                
+            }
+        }
+        .p-np{
+            margin-top: auto;
+            @media (max-width: 768px) {
+                font-size: cal(18);
+                
             }
         }
     }
@@ -294,7 +308,7 @@
         height: cal(850);
 
         @media (max-width: 768px) {
-            margin-top: cal(24);
+            margin-top: cal(34);
             width: 100%;
             height: cal(360);
         }

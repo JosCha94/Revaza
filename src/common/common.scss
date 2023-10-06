@@ -54,6 +54,11 @@ a:hover {
 .container-main {
     width: 100%;
 }
+.main-2{
+    @media (max-width: 768px) {
+        margin-bottom: cal(-140);
+    }
+}
 
 .bg-white {
     background-color: var(--revaza-white);

@@ -1,10 +1,13 @@
 .sec-p1 {
     padding-top: cal(295);
+    @media (max-width: 768px) {
+        padding-top: cal(180);
+    }
 
     div {
         margin-top: cal(24);
         @media (max-width: 768px) {
-            font-size: cal(20);
+            font-size: cal(18);
         }
     }
 
@@ -14,7 +17,7 @@
     margin-top: cal(50);
     padding-bottom: cal(120);
     @media (max-width: 768px) {
-        font-size: cal(20);
+        font-size: cal(18);
     }
 
     h4 {
@@ -27,8 +30,8 @@
         margin-bottom: cal(24) !important;
         color: var(--revaza-black);
         @media (max-width: 768px) {
-            font-size: cal(20);
-            line-height: cal(24);
+            font-size: cal(18);
+            line-height: cal(22);
             margin-top: cal(20) !important;
             margin-bottom: cal(20) !important;
         }
@@ -42,7 +45,7 @@
         line-height: cal(60);
         margin-bottom: 0px !important;
         @media (max-width: 768px) {
-            font-size: cal(20);
+            font-size: cal(18);
             line-height: cal(50);
         }
         

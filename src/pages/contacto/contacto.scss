@@ -1,12 +1,12 @@
 .contacto {
-    background-color: var(--revaza-black);
+    background-color: var(--revaza-semi-black);
     height: auto;
 }
 
 .sec-c1 {
     padding-top: cal(295);
     @media (max-width: 768px) {
-        padding-top: cal(102);
+        padding-top: cal(180);
     }
 
     .form {
@@ -47,7 +47,7 @@
     padding-bottom: cal(175);
     @media (max-width: 768px) {
         margin-top: cal(73);
-        padding-bottom: cal(175);
+        padding-bottom: cal(132);
     }
     .redes{
         display: flex;

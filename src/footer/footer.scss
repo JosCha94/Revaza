@@ -5,6 +5,11 @@
     margin-top: calc(100vw * 140 / var(--width_base));
     display: flex;
     flex-direction: column;
+
+    @media (max-width: 768px) {
+        padding-bottom: cal(129);
+
+    }
 }
 
 .logo-footer {
@@ -12,19 +17,49 @@
     height: auto;
     margin: auto;
     margin-bottom: calc(100vw * 104 / var(--width_base));
-    ;
+
+    @media (max-width: 768px) {
+        width: cal(220);
+        margin-bottom: cal(32);
+
+    }
 }
 
 .into-footer {
     width: calc(100vw * 887 / var(--width_base));
     display: flex;
     justify-content: space-between;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        width: cal(224);
+        row-gap: cal(12);
+        font-size: cal(18);
+    }
+
+    a {
+        @media (max-width: 768px) {
+            font-size: cal(18) !important;
+        }
+    }
 }
 
 .into-footer-2 {
     width: calc(100vw * 480 / var(--width_base));
     display: flex;
     justify-content: space-between;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        width: 100%;
+        row-gap: cal(12);
+    }
+
+    a {
+        @media (max-width: 768px) {
+            font-size: cal(18) !important;
+        }
+    }
 }
 
 .out-footer {
@@ -36,6 +71,12 @@
 
     padding-top: calc(100vw * 32 / var(--width_base));
     padding-bottom: calc(100vw * 32 / var(--width_base));
+
+    @media (max-width: 768px) {
+        width: cal(338);
+        padding-top: cal(12);
+        padding-bottom: cal(12);
+    }
 }
 
 .into-footer a,
@@ -53,16 +94,27 @@
     border-bottom: 1px solid #CCA36E;
 }
 
-.footer-info p {
-    color: var(--revaza-white);
-    text-align: center;
-    font-family: Tinos;
-    font-size: calc(100vw * 24 / var(--width_base));
-    font-style: normal;
-    font-weight: 400;
-    line-height: calc(100vw * 34 / var(--width_base));
-    margin-bottom: calc(100vw * 12 / var(--width_base)) !important;
-    text-align: center;
+.footer-info {
+    @media (max-width: 768px) {
+        padding-left: cal(41);
+        padding-right: cal(41);
+    }
+    p {
+        color: var(--revaza-white);
+        text-align: center;
+        font-family: Tinos;
+        font-size: calc(100vw * 24 / var(--width_base));
+        font-style: normal;
+        font-weight: 400;
+        line-height: calc(100vw * 34 / var(--width_base));
+        margin-bottom: calc(100vw * 12 / var(--width_base)) !important;
+        text-align: center;
+
+        @media (max-width: 768px) {
+            font-size: cal(18);
+            line-height: cal(26);
+        }
+    }
 }
 
 .row-links {
