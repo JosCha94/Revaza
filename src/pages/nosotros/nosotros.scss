@@ -213,6 +213,18 @@
     color: var(--revaza-brown); /* Cambia el color del texto activo si es necesario */
   }
 
+  #splide_pilares .splide__pagination {
+    font-size: cal(16); /* Cambia el tamaño de la fuente de la paginación */
+  }
+  
+  /* Cambia el tamaño de los puntos de la paginación */
+  #splide_pilares .splide__pagination .splide__pagination__page {
+    width: cal(20); 
+    height: cal(20); 
+    line-height: cal(20); /* Alinea verticalmente el contenido de los puntos */
+    margin-right: cal(10); 
+  }
+
 .mt-300 {
     margin-top: cal(300);
 }
