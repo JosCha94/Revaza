@@ -38,7 +38,7 @@ $imagen_disc = get_field("imagen");
             <p class="p-24"><?= $texto_ban ?></p>
         </div>
     </section>
-    <section class="container py-240">
+    <section class="container sec-socios">
         <h2>SOCIOS</h2>
         <div class="div-socios">
             <?php foreach ($socios as $socio) : ?>
@@ -70,54 +70,76 @@ $imagen_disc = get_field("imagen");
             <h2>NUESTROS PILARES</h2>
             <p class="p-24">Somos un grupo empresarial comprometido con la aceleración del crecimiento económico del país y de nuestra gent</p>
         </div>
-        <div class="div-pilares">
-            <?php foreach ($pilares as $key => $pilar) : ?>
-                <?php if ($key == 0) : ?>
-                    <div class="card-pilar h-auto w-auto mt-300 flex-col">
-                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
-                        <div class="div-card text-center">
-                            <h4><?= $pilar['nombre'] ?></h4>
-                            <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
+        <div class="ocultar-mov">
+            <div class="div-pilares">
+                <?php foreach ($pilares as $key => $pilar) : ?>
+                    <?php if ($key == 0) : ?>
+                        <div class="card-pilar h-auto w-auto mt-300 flex-col">
+                            <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                            <div class="div-card text-center">
+                                <h4><?= $pilar['nombre'] ?></h4>
+                                <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
 
+                            </div>
                         </div>
-                    </div>
-                <? elseif ($key == 1) : ?>
-                    <div class="card-pilar h-auto w-auto flex-col">
-                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
-                        <div class="div-card text-center">
-                            <h4><?= $pilar['nombre'] ?></h4>
-                            <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
+                    <? elseif ($key == 1) : ?>
+                        <div class="card-pilar h-auto w-auto flex-col">
+                            <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                            <div class="div-card text-center">
+                                <h4><?= $pilar['nombre'] ?></h4>
+                                <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
 
+                            </div>
                         </div>
-                    </div>
-                <? elseif ($key == 2) : ?>
-                    <div class="card-pilar h-auto w-auto mt-300 flex-col">
-                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
-                        <div class="div-card text-center">
-                            <h4><?= $pilar['nombre'] ?></h4>
-                            <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
+                    <? elseif ($key == 2) : ?>
+                        <div class="card-pilar h-auto w-auto mt-300 flex-col">
+                            <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                            <div class="div-card text-center">
+                                <h4><?= $pilar['nombre'] ?></h4>
+                                <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
 
+                            </div>
                         </div>
-                    </div>
-                <? elseif ($key == 3) : ?>
-                    <div class="card-pilar h-auto w-auto ml-581 mt--300 flex-col">
-                        <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
-                        <div class="div-card text-center">
-                            <h4><?= $pilar['nombre'] ?></h4>
-                            <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
+                    <? elseif ($key == 3) : ?>
+                        <div class="card-pilar h-auto w-auto ml-581 mt--300 flex-col">
+                            <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                            <div class="div-card text-center">
+                                <h4><?= $pilar['nombre'] ?></h4>
+                                <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
 
+                            </div>
                         </div>
-                    </div>
-                <?php endif; ?>
-            <?php endforeach ?>
+                    <?php endif; ?>
+                <?php endforeach ?>
+            </div>
+        </div>
+        <div class="mostrar-mov">
+            <div id="splide_pilares" class="splide h-auto w-auto div-pilares ">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <?php foreach ($pilares as $pilar) : ?>
+                            <li class="splide__slide">
+                                <div class="card-pilar h-auto w-auto flex-col">
+                                    <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
+                                    <div class="div-card text-center">
+                                        <h4><?= $pilar['nombre'] ?></h4>
+                                        <p class="color-white p-20"><?= $pilar['detalle'] ?></p>
+
+                                    </div>
+                                </div>
+                            </li>
+                        <?php endforeach ?>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
-    <section class="perfil">
+    <section class="sec-perfil">
         <div class="container">
             <div>
                 <h2>Perfil</h2>
             </div>
-            <div class="flex">
+            <div class="div-perfil">
                 <div class="text-center div-mv">
                     <img src="<?= $detalle_mi['imagen_mision']['url'] ?>" class="icon-mv" alt="<?= $detalle_mi['imagen_mision']['alt'] ?>">
                     <h4>Misión</h4>
@@ -131,13 +153,13 @@ $imagen_disc = get_field("imagen");
             </div>
         </div>
     </section>
-    <section class="discurso container flex">
+    <section class="sec-discurso container">
         <div>
             <h2><?= $titulo_dis ?></h2>
             <p class="p-24"><?= $discurso ?></p>
             <p class="p-24"><?= $nombre ?></p>
             <p class="p-24"><?= $puesto ?></p>
         </div>
-        <img src="<?= $imagen_disc['url']?>" alt="<?= $imagen_disc['alt']?>">
+        <img src="<?= $imagen_disc['url'] ?>" alt="<?= $imagen_disc['alt'] ?>">
     </section>
 </main>

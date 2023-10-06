@@ -1,4 +1,3 @@
-
 :root {
     --width_base: 1920;
     --revaza-brown: #987532;
@@ -7,19 +6,28 @@
     --revaza-grey: #DFDFDF;
     --revaza-dark: #1D1B1A;
     --revaza-semi-black: #323232;
+
+    @media (max-width: 768px) {
+        --width_base: 420;
+    }
 }
-.color-white{
+
+.color-white {
     color: var(--revaza-white);
 }
-.color-black{
+
+.color-black {
     color: var(--revaza-black);
 }
-.color-brown{
+
+.color-brown {
     color: var(--revaza-brown);
 }
+
 body {
     background-color: var(--revaza-white);
 }
+
 html {
     scroll-behavior: smooth;
 }
@@ -34,9 +42,13 @@ a,
 a:hover {
     text-decoration: none !important;
 }
+
 .container {
     width: calc(100vw*(1700/var(--width_base)));
     margin: auto;
+    @media (max-width: 768px) {
+        width: calc(100vw*(354/var(--width_base)));
+    }
 }
 
 .container-main {
@@ -47,16 +59,22 @@ a:hover {
     background-color: var(--revaza-white);
 }
 
-h1{
-    color: var( --revaza-brown);
+h1 {
+    color: var(--revaza-brown);
     font-family: Tinos;
     font-size: calc(100vw*(60/var(--width_base)));
     font-style: normal;
     font-weight: 700;
     line-height: calc(100vw*(60/var(--width_base)));
     margin-bottom: 0px !important;
+
+    @media (max-width: 768px) {
+        font-size: calc(100vw*(40/var(--width_base)));
+        line-height: calc(100vw*(40/var(--width_base)));
+    }
 }
-h2{
+
+h2 {
     color: var(--revaza-brown);
     font-family: Tinos;
     font-size: calc(100vw*(44/var(--width_base)));
@@ -64,17 +82,26 @@ h2{
     font-weight: 700;
     line-height: calc(100vw*(52.8/var(--width_base)));
     margin-bottom: 0px !important;
+    @media (max-width: 768px) {
+        line-height: calc(100vw*(44/var(--width_base)));
+    }
 }
-h3{
-    color: var( --revaza-brown);
+
+h3 {
+    color: var(--revaza-brown);
     font-family: Tinos;
     font-size: cal(40);
     font-style: normal;
     font-weight: 700;
     line-height: cal(48);
     margin-bottom: 0px !important;
+    @media (max-width: 768px) {
+        font-size: cal(32);
+        line-height: calc(100vw*(38/var(--width_base)));
+    }
 }
-h4{
+
+h4 {
     color: var(--revaza-brown);
     font-family: Tinos;
     font-size: cal(32);
@@ -82,8 +109,13 @@ h4{
     font-weight: 700;
     line-height: cal(38);
     margin-bottom: 0px !important;
+    @media (max-width: 768px) {
+        font-size: cal(30);
+        line-height: calc(100vw*(36/var(--width_base)));
+    }
 }
-.p-24{
+
+.p-24 {
     font-family: Lato;
     font-size: calc(100vw*(24/var(--width_base)));
     font-style: normal;
@@ -91,7 +123,8 @@ h4{
     line-height: calc(100vw*(28/var(--width_base)));
     margin-bottom: 0px !important;
 }
-.h1-home{
+
+.h1-home {
     color: var(--revaza-grey);
     font-family: Tinos;
     font-size: calc(100vw*(40/var(--width_base)));
@@ -100,6 +133,7 @@ h4{
     line-height: calc(100vw*(48/var(--width_base)));
     margin-bottom: 0px !important;
 }
+
 .vh-100 {
     height: 100vh;
 }
@@ -107,6 +141,7 @@ h4{
 .vw-100 {
     width: 100vw;
 }
+
 .relative {
     position: relative;
 }
@@ -134,14 +169,33 @@ h4{
 .text-center {
     text-align: center;
 }
-.flex{
+
+.flex {
     display: flex;
 }
-.flex_between{
+
+.flex_between {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
-.mb-menos-140{
+
+.mb-menos-140 {
     margin-bottom: cal(-140);
+}
+
+.mostrar-mov {
+    display: none;
+
+    @media (max-width: 768px) {
+        display: block;
+    }
+}
+
+.ocultar-mov {
+    display: block;
+
+    @media (max-width: 768px) {
+        display: none;
+    }
 }
