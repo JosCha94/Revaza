@@ -151,6 +151,8 @@
     }
 }
 
+  
+
 .div-pilares {
     display: flex;
     flex-wrap: wrap;
@@ -163,9 +165,7 @@
 
         @media (max-width: 768px) {
             width: 100%;
-            padding-left: cal(5);
-            padding-right: cal(5);
-            padding-bottom: cal(106);
+            margin-bottom: cal(106);
 
         }
 
@@ -198,10 +198,13 @@
     }
 }
 
+#splide_pilares .splide__slide {
+    margin-right: cal(12); 
+  }
+
 #splide_pilares .splide__pagination {
     position: absolute;
     top: cal(600); 
-    right: cal(20); 
   }
 
   #splide_pilares .splide__pagination .splide__pagination__page:not(.splide__pagination__page--active) {
