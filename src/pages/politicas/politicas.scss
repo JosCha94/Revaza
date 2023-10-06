@@ -3,7 +3,9 @@
 
     div {
         margin-top: cal(24);
-        ;
+        @media (max-width: 768px) {
+            font-size: cal(20);
+        }
     }
 
 }
@@ -11,6 +13,9 @@
 .sec-p2 {
     margin-top: cal(50);
     padding-bottom: cal(120);
+    @media (max-width: 768px) {
+        font-size: cal(20);
+    }
 
     h4 {
         font-family: Lato;
@@ -21,6 +26,12 @@
         margin-top: cal(24) !important;
         margin-bottom: cal(24) !important;
         color: var(--revaza-black);
+        @media (max-width: 768px) {
+            font-size: cal(20);
+            line-height: cal(24);
+            margin-top: cal(20) !important;
+            margin-bottom: cal(20) !important;
+        }
     }
 
     em {
@@ -30,6 +41,11 @@
         font-weight: 600;
         line-height: cal(60);
         margin-bottom: 0px !important;
+        @media (max-width: 768px) {
+            font-size: cal(20);
+            line-height: cal(50);
+        }
+        
     }
     em:before {
         content: "\2022"; /* Código para el círculo • */
