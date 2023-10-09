@@ -31,7 +31,6 @@ $empresas = get_field("listado_de_empresas");
         <h1><?php echo $titulo_ban; ?></h1>
         <p><?php echo $texto_ban; ?></p>
     </div>
-
 </section>
 <div class="row-slider">
 <?php
