@@ -1,0 +1,204 @@
+.trabaja {
+    background-color: var(--revaza-semi-black);
+    height: auto;
+}
+
+.sec-t1 {
+    padding-top: cal(295);
+
+    @media (max-width: 768px) {
+        padding-top: cal(180);
+    }
+
+    p {
+        @media (min-width: 763px) {
+            margin-top: cal(24);
+            font-weight: 300;
+        }
+
+        @media (max-width: 768px) {
+            padding-top: cal(1);
+            font-weight: 300;
+        }
+    }
+
+    .form {
+        margin-top: cal(68);
+        width: cal(1093);
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+
+        @media (max-width: 768px) {
+            width: 100%;
+        }
+
+        p label {
+            color: var(--revaza-white);
+            font-family: Lato;
+            font-size: cal(28);
+            font-style: normal;
+            font-weight: 600;
+            line-height: cal(50);
+            margin-bottom: 0px !important;
+
+            @media (max-width: 768px) {
+                font-size: cal(18);
+                line-height: cal(40);
+            }
+        }
+
+        input {
+            width: 100%;
+        }
+
+        // input[type="file"]{
+        //     background-color: #FCFCFC;
+        //     padding-top: cal(15);
+        //     padding-bottom: cal(15);
+        // }
+        input[type="submit"] {
+            background-color: var(--revaza-brown);
+        }
+    }
+}
+
+.sec-t2 {
+    margin-top: cal(135);
+    padding-bottom: cal(175);
+
+    @media (max-width: 768px) {
+        margin-top: cal(73);
+        padding-bottom: cal(132);
+    }
+
+    .redes {
+        display: flex;
+        justify-content: center;
+        gap: cal(24);
+
+        a {
+            width: cal(32);
+            height: cal(32);
+            margin-top: cal(24);
+
+            svg {
+                width: 100%;
+                height: 100%;
+            }
+        }
+    }
+}
+
+.fancy-file {
+    display: none;
+}
+
+.fancy-file-label {
+    display: flex;
+    flex: 1;
+    @media (max-width: 768px) {
+        flex-direction: column;
+        gap: cal(12);
+    }
+}
+
+.fancy-file-name,
+.fancy-file-button {
+    padding: cla(5) cal(10);
+}
+
+.fancy-file-name {
+    background: #FFF;
+    border: 1px solid #FFF;
+    flex: 1;
+    color: #000;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    // width: cal(291);
+    height: cal(60);
+    font-size: cal(22);
+    font-weight: 400;
+    margin-left: cal(2);
+    padding-top: cal(16);
+    padding-bottom: cal(16);
+    padding-right: cal(24);
+    padding-left: cal(24);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    width: auto;
+    height: cal(60);
+    @media (max-width: 768px) {
+        font-size: cal(18);
+    }
+}
+
+.fancy-file-button {
+    background: var(--revaza-white);
+    border: 1px solid var(--revaza-brown);
+    white-space: nowrap;
+    color: var(--revaza-brown);
+    padding-top: cal(24);
+    padding-bottom: cal(24);
+    padding-right: cal(36);
+    padding-left: cal(36);
+    width: auto;
+    height: cal(60);
+    font-size: cal(22);
+    font-weight: 400;
+    margin-right: cal(2);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @media (max-width: 768px) {
+        font-size: cal(18);
+    }
+}
+
+.icon-btn-file {
+    width: cal(20);
+    height: cal(24);
+    margin-right: cal(24);
+}
+
+.span-out {
+    font-size: cal(22);
+    font-weight: 400;
+    // font-family: Tinos;
+    font-style: normal;
+    color: gray;
+    @media (max-width: 768px) {
+        font-size: cal(18);
+    }
+}
+
+.div-fancy {
+    display: flex;
+    flex: 1;
+    width: auto;
+    height: cal(60);
+    padding: 0;
+    margin: 0;
+}
+
+.btn-x {
+    color: gray;
+    background-color: var(--revaza-white);
+    height: cal(60);
+    width: auto;
+    margin: 0;
+    text-align: center;
+}
+
+.btn-x:hover {
+    color: var(--revaza-black);
+    background-color: var(--revaza-white);
+}
+
+.btn-x:focus {
+    color: gray;
+    background-color: var(--revaza-white);
+}

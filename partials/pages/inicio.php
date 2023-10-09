@@ -1,4 +1,4 @@
-<div class="container-main">
+<div class="container-main main-2">
     <div id="banner-home" class="splide" role="group" aria-label="Splide Basic HTML Example">
         <div class="splide__track">
                 <div class="splide__list">

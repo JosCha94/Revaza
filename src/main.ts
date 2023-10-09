@@ -19,3 +19,4 @@ import "@splidejs/splide/css";
 import "@splidejs/splide/css/default";
 import "@splidejs/splide/css/core";
 import "./pages";
+

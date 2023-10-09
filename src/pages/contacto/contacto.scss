@@ -1,10 +1,13 @@
 .contacto {
-    background-color: var(--revaza-black);
+    background-color: var(--revaza-semi-black);
     height: auto;
 }
 
 .sec-c1 {
     padding-top: cal(295);
+    @media (max-width: 768px) {
+        padding-top: cal(180);
+    }
 
     .form {
         margin-top: cal(68);
@@ -12,6 +15,9 @@
         height: auto;
         margin-left: auto;
         margin-right: auto;
+        @media (max-width: 768px) {
+            width: 100%;
+        }
 
         p label {
             color: var(--revaza-white);
@@ -21,6 +27,10 @@
             font-weight: 600;
             line-height: cal(50);
             margin-bottom: 0px !important;
+            @media (max-width: 768px) {
+                font-size: cal(18);
+                line-height: cal(40);
+            }
         }
 
         input{
@@ -35,6 +45,10 @@
 .sec-c2 {
     margin-top: cal(135);
     padding-bottom: cal(175);
+    @media (max-width: 768px) {
+        margin-top: cal(73);
+        padding-bottom: cal(132);
+    }
     .redes{
         display: flex;
         justify-content: center;
