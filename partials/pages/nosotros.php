@@ -24,7 +24,7 @@ $imagen_disc = get_field("imagen");
     <section class="relative">
         <div id="banner_nosotros" class="splide h-auto w-auto ocultar-mov banner_nosotros">
             <div class="splide__track">
-                <ul class="splide__list ocultar-mov">
+                <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
                         <?php if($imagen['dispositivo'] == 'Desktop'): ?>
                             <li class="splide__slide">
@@ -37,7 +37,7 @@ $imagen_disc = get_field("imagen");
         </div>
         <div id="banner_nosotros2" class="splide h-auto w-auto mostrar-mov banner_nosotros">
             <div class="splide__track">
-                <ul class="splide__list ocultar-mov">
+                <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
                         <?php if($imagen['dispositivo'] == 'Mobile'): ?>
                             <li class="splide__slide">
