@@ -22,7 +22,7 @@ $imagen_disc = get_field("imagen");
 ?>
 <main class="mb-menos-140">
     <section class="relative">
-        <div id="banner_nosotros" class="splide h-auto w-auto ocultar-mov banner_nosotros">
+        <div class="splide h-auto w-auto ocultar-mov banner_nosotros">
             <div class="splide__track">
                 <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
@@ -35,7 +35,7 @@ $imagen_disc = get_field("imagen");
                 </ul>
             </div>
         </div>
-        <div id="banner_nosotros-mov" class="splide h-auto w-auto mostrar-mov banner_nosotros">
+        <div class="splide h-auto w-auto mostrar-mov banner_nosotros">
             <div class="splide__track">
                 <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
