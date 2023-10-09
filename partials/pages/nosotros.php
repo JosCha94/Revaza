@@ -35,7 +35,7 @@ $imagen_disc = get_field("imagen");
                 </ul>
             </div>
         </div>
-        <div id="banner_nosotros2" class="splide h-auto w-auto mostrar-mov banner_nosotros">
+        <div id="banner_nosotros-mov" class="splide h-auto w-auto mostrar-mov banner_nosotros">
             <div class="splide__track">
                 <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>

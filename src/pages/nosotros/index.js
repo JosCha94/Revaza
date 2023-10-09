@@ -1,12 +1,11 @@
 import $ from "jquery";
 import Splide from "@splidejs/splide"
-import { AutoScroll } from '@splidejs/splide-extension-auto-scroll';
+// import { AutoScroll } from '@splidejs/splide-extension-auto-scroll';
 if($('#banner_nosotros').length > 0){
 const splide_nosotros = new Splide("#banner_nosotros", {
   type: "loop",
   speed: 5000,
   autoplay: true,
-  // start: 3000,
   interval: 6000,
   pauseOnHover: false,
   pagination: false,
@@ -28,8 +27,8 @@ const splide_nosotros = new Splide("#banner_nosotros", {
 splide_nosotros.mount();
 }
 
-if($('#banner_nosotros2').length > 0){
-  const splide_nosotros2 = new Splide("#banner_nosotros2", {
+if($('#banner_nosotros-mov').length > 0){
+  const splide_nosotros_mov = new Splide("#banner_nosotros-mov", {
     type: "loop",
     speed: 2000,
     autoplay: true,
@@ -40,14 +39,8 @@ if($('#banner_nosotros2').length > 0){
     isNavigation: false,
     perPage: 1,
     perMove: 1,
-    // breakpoints: {
-    //   768: {
-    //     interval: 3000,
-    //     speed: 2000,
-    //   },
-    // },
   });
-  splide_nosotros2.mount();
+  splide_nosotros_mov.mount();
   }
 
 if($('#splide_pilares').length > 0){
