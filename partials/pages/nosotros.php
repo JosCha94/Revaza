@@ -22,13 +22,28 @@ $imagen_disc = get_field("imagen");
 ?>
 <main class="mb-menos-140">
     <section class="relative">
-        <div id="banner_nosotros" class="splide h-auto w-auto">
+        <div id="banner_nosotros" class="splide h-auto w-auto ocultar-mov banner_nosotros">
             <div class="splide__track">
-                <ul class="splide__list">
+                <ul class="splide__list ocultar-mov">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
-                        <li class="splide__slide">
-                            <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
-                        </li>
+                        <?php if($imagen['dispositivo'] == 'Desktop'): ?>
+                            <li class="splide__slide">
+                                <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
+                            </li>
+                        <?php endif; ?>
+                    <?php endforeach ?>
+                </ul>
+            </div>
+        </div>
+        <div id="banner_nosotros2" class="splide h-auto w-auto mostrar-mov banner_nosotros">
+            <div class="splide__track">
+                <ul class="splide__list ocultar-mov">
+                    <?php foreach ($imagenes_ban as $imagen) : ?>
+                        <?php if($imagen['dispositivo'] == 'Mobile'): ?>
+                            <li class="splide__slide">
+                                <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="banner-nosotros">
+                            </li>
+                        <?php endif; ?>
                     <?php endforeach ?>
                 </ul>
             </div>
