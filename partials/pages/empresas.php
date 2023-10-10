@@ -33,18 +33,18 @@ $empresas = get_field("listado_de_empresas");
     </div>
 </section>
 <div class="row-slider">
-    <?php
-    if (have_rows('slider_logos_empresas')) :
-        while (have_rows('slider_logos_empresas')) : the_row();
+<?php
+    if( have_rows('slider_logos_empresas') ):
+        while( have_rows('slider_logos_empresas') ) : the_row();
             $logo = get_sub_field('logos');
             $logo_dorado = get_sub_field('logo_dorado');
-    ?>
-            <div class="row-slider-div">
-                <img class="logo-b" src="<?php echo $logo['url']; ?> " alt="">
-                <img class="logo-d" src="<?php echo $logo_dorado['url']; ?> " alt="">
-            </div>
+?>
+        <div class="row-slider-div">
+            <img class="logo-b" src="<?php echo $logo['url']; ?> " alt="">
+            <img class="logo-d" src="<?php echo $logo_dorado['url']; ?> " alt="">       
+        </div>
 
-    <?php
+<?php
         endwhile;
     else :
     endif;
@@ -53,29 +53,29 @@ $empresas = get_field("listado_de_empresas");
 </div>
 <section class="container-main list-empresas">
     <div class="container">
-        <?php
-        if (have_rows('listado_de_empresas')) :
-            while (have_rows('listado_de_empresas')) : the_row();
+    <?php
+        if( have_rows('listado_de_empresas') ):
+            while( have_rows('listado_de_empresas') ) : the_row();
                 $nombre = get_sub_field('nombre');
                 $detalle = get_sub_field('detalle');
                 $url = get_sub_field('url_de_la_empresa');
                 $logo_de_la_empresa = get_sub_field('logo_de_la_empresa');
-        ?>
-                <div class="box-empresas">
-                    <div class="texto-empresa">
-                        <p class="title-empresa"><?php echo $nombre; ?></p>
-                        <p class="subtitle-empresa"><?php echo $detalle; ?></p>
-                        <a class="btn-ir" href="<?php echo $url; ?>">IR A SITIO
-                            <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M16 10L0.249999 19.0933L0.25 0.906733L16 10Z" fill="white" />
-                            </svg>
-                        </a>
-                    </div>
-                    <div class="logo-empresa">
-                        <img src="<?php echo $logo_de_la_empresa['url']; ?>" alt="">
-                    </div>
-                </div>
-        <?php
+                ?>
+                        <div class="box-empresas">
+                            <div class="texto-empresa">
+                                <p class="title-empresa"><?php echo $nombre; ?></p>
+                                <p class="subtitle-empresa"><?php echo $detalle; ?></p>
+                                <a class="btn-ir" href="<?php echo $url; ?>">IR A SITIO 
+                                    <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M16 10L0.249999 19.0933L0.25 0.906733L16 10Z" fill="white"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="logo-empresa">
+                                <img src="<?php echo $logo_de_la_empresa['url'];?>" alt="">
+                            </div>
+                        </div>
+                <?php
             endwhile;
         else :
         endif;

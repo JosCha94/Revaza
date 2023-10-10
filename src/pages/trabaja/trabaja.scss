@@ -52,13 +52,10 @@
             width: 100%;
         }
 
-        // input[type="file"]{
-        //     background-color: #FCFCFC;
-        //     padding-top: cal(15);
-        //     padding-bottom: cal(15);
-        // }
         input[type="submit"] {
-            background-color: var(--revaza-brown);
+            background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(598) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+            text-align: left;
+            padding-left: cal(490);
         }
     }
 }
@@ -97,6 +94,7 @@
 .fancy-file-label {
     display: flex;
     flex: 1;
+
     @media (max-width: 768px) {
         flex-direction: column;
         gap: cal(12);
@@ -130,6 +128,7 @@
     justify-content: start;
     width: auto;
     height: cal(60);
+
     @media (max-width: 768px) {
         font-size: cal(18);
     }
@@ -153,6 +152,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+
     @media (max-width: 768px) {
         font-size: cal(18);
     }
@@ -170,6 +170,7 @@
     // font-family: Tinos;
     font-style: normal;
     color: gray;
+
     @media (max-width: 768px) {
         font-size: cal(18);
     }
@@ -203,7 +204,7 @@
     background-color: var(--revaza-white);
 }
 
-.wpcf7-response-output{
+.wpcf7-response-output {
     color: red;
     border: solid 1px red !important;
 }

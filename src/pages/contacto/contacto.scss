@@ -5,6 +5,7 @@
 
 .sec-c1 {
     padding-top: cal(295);
+
     @media (max-width: 768px) {
         padding-top: cal(180);
     }
@@ -15,6 +16,7 @@
         height: auto;
         margin-left: auto;
         margin-right: auto;
+
         @media (max-width: 768px) {
             width: 100%;
         }
@@ -27,37 +29,47 @@
             font-weight: 600;
             line-height: cal(50);
             margin-bottom: 0px !important;
+
             @media (max-width: 768px) {
                 font-size: cal(18);
                 line-height: cal(40);
             }
         }
 
-        input{
+        input {
             width: 100%;
         }
-        input[type="submit"]{
-            background-color: var(--revaza-brown);
+
+        input[type="submit"] {
+            background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(598) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+            text-align: left;
+            padding-left: cal(490);
         }
+
     }
 }
+
 
 .sec-c2 {
     margin-top: cal(135);
     padding-bottom: cal(175);
+
     @media (max-width: 768px) {
         margin-top: cal(73);
         padding-bottom: cal(132);
     }
-    .redes{
+
+    .redes {
         display: flex;
         justify-content: center;
         gap: cal(24);
-        a{
+
+        a {
             width: cal(32);
             height: cal(32);
             margin-top: cal(24);
-            svg{
+
+            svg {
                 width: 100%;
                 height: 100%;
             }
