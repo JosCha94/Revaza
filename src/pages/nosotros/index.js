@@ -2,8 +2,8 @@ import $ from "jquery";
 import Splide from "@splidejs/splide"
 // import { AutoScroll } from '@splidejs/splide-extension-auto-scroll';
 
-$('.banner_nosotros').each(function(index, element) {
-  const splide_nosotros = new Splide(element, {
+$('.banner-carrucel').each(function(index, element) {
+  const splide_banner = new Splide(element, {
     type: "loop",
     speed: 5000,
     autoplay: true,
@@ -21,7 +21,7 @@ $('.banner_nosotros').each(function(index, element) {
       },
     },
   });
-  splide_nosotros.mount();
+  splide_banner.mount();
 });
 
 if($('#splide_pilares').length > 0){
