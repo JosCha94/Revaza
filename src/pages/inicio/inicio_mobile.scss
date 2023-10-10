@@ -1,0 +1,19 @@
+.img-banners {
+    width: 100%;
+    height: calc(100vw * 800 / var(--width_base));
+}
+.box-inicio {
+    padding-top: calc(100vw * 350 / var(--width_base));
+    width: calc(100vw * 238 / var(--width_base));
+    margin-left: calc(100vw * 30 / var(--width_base));
+}
+.overlay ul li a {
+   
+    font-size: calc(100vw * 28 / var(--width_base));
+    font-style: normal;
+    font-weight: 700;
+    line-height: calc(100vw * 40 / var(--width_base));
+}
+.overlay ul li {
+    margin-bottom: calc(100vw * 32 / var(--width_base));
+}
