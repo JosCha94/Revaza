@@ -7,28 +7,30 @@ $texto_ban_mov = get_field("texto_descriptivo_mobile");
 $empresas = get_field("listado_de_empresas");
 ?>
 <section class="container-main section-empresas">
-    <div class="splide h-auto w-auto ocultar-mov banner-carrucel">
+    <div class="splide h-auto w-auto ocultar-mov banner-carrucel-empresas">
         <div class="splide__track">
             <ul class="splide__list">
                 <?php foreach (get_field("listado_de_banners") as $imagen) : ?>
-                    <li class="splide__slide relative">
-                        <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banners-2">
-                        <div class="gradient-overlay-empresas"></div>
-                    </li>
+                    <?php if ($imagen['dispositivo'] == 'Desktop') : ?>
+                        <li class="splide__slide empresas-desk">
+                            <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banners-2">
+                            <div class="gradient-overlay-empresas"></div>
+                        </li>
+                    <?php endif; ?>
                 <?php endforeach ?>
             </ul>
         </div>
     </div>
-    <div class="splide h-auto w-auto mostrar-mov banner-carrucel">
+    <div class="splide h-auto w-auto mostrar-mov banner-carrucel-empresas">
         <div class="splide__track">
             <ul class="splide__list">
                 <?php foreach (get_field("listado_de_banners") as $imagen) : ?>
-
-                    <li class="splide__slide relative">
-                        <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banners-2">
-                        <div class="gradient-overlay-empresas"></div>
-                    </li>
-
+                    <?php if ($imagen['dispositivo'] == 'Mobile') : ?>
+                        <li class="splide__slide empresas-mov">
+                            <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banners-2">
+                            <div class="gradient-overlay-empresas"></div>
+                        </li>
+                    <?php endif; ?>
                 <?php endforeach ?>
             </ul>
         </div>

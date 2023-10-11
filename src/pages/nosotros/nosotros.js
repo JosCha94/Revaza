@@ -2,7 +2,11 @@ import $ from "jquery";
 import Splide from "@splidejs/splide"
 // import { AutoScroll } from '@splidejs/splide-extension-auto-scroll';
 
-$('.banner-carrucel').each(function(index, element) {
+$('.banner-carrucel-nosotros').each(function(index, element) {
+  const desk_nst = $('.nosotros-desk')
+  const Slides_nst_d = desk_nst.length;
+  const mov_nst = $('.nosotros-mov')
+  const Slides_nst_m = mov_nst.length;
   const splide_banner = new Splide(element, {
     type: "loop",
     speed: 5000,
@@ -14,10 +18,12 @@ $('.banner-carrucel').each(function(index, element) {
     isNavigation: false,
     perPage: 1,
     perMove: 1,
+    drag: (Slides_nst_d > 1)? true : false,
     breakpoints: {
       768: {
         interval: 3000,
         speed: 2000,
+        drag: (Slides_nst_m > 1)? true : false,
       },
     },
   });

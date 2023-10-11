@@ -23,26 +23,29 @@ $imagen_disc = get_field("imagen");
 ?>
 <main class="mb-menos-140">
     <section class="relative">
-        <div class="splide h-auto w-auto ocultar-mov banner-carrucel">
+        <div class="splide h-auto w-auto ocultar-mov banner-carrucel-nosotros">
             <div class="splide__track">
-                <ul class="splide__list">
+                <ul class="splide__list relative">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
                         <?php if($imagen['dispositivo'] == 'Desktop'): ?>
-                            <li class="splide__slide">
+                            <li class="splide__slide nosotros-desk">
                                 <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-nosotros">
+                                <div class="gradient-overlay-nosotros"></div>
                             </li>
+                            
                         <?php endif; ?>
                     <?php endforeach ?>
                 </ul>
             </div>
         </div>
-        <div class="splide h-auto w-auto mostrar-mov banner-carrucel">
+        <div class="splide h-auto w-auto mostrar-mov banner-carrucel-nosotros">
             <div class="splide__track">
                 <ul class="splide__list">
                     <?php foreach ($imagenes_ban as $imagen) : ?>
                         <?php if($imagen['dispositivo'] == 'Mobile'): ?>
-                            <li class="splide__slide">
+                            <li class="splide__slide nosotros-mov">
                                 <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-nosotros">
+                                <div class="gradient-overlay-nosotros"></div>
                             </li>
                         <?php endif; ?>
                     <?php endforeach ?>
