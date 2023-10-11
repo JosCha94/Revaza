@@ -9,10 +9,9 @@ jQuery(document).ready(function () {
     jQuery(".overlay").addClass("open");
     // @ts-ignore
     jQuery(".nav-pri").css("opacity", 0);
-    // @ts-ignore
-    jQuery(".nav-pri").css("transition", "opacity 0.5s ease-out");
+        // @ts-ignore
+    jQuery(".nav-pri").css("transition", "opacity 0.5s ease-in-out");
   });
-
   // @ts-ignore
   jQuery(".close-menu").on("click", function () {
     // @ts-ignore
@@ -20,10 +19,9 @@ jQuery(document).ready(function () {
     // @ts-ignore
     jQuery(".nav-pri").css("opacity", 1);
     // @ts-ignore
-    jQuery(".nav-pri").css("transition", "opacity 0.5s ease-in");
+    jQuery(".nav-pri").css("transition", "opacity 0.8s linear");
   });
 });
-
 
 import "@splidejs/splide/css";
 import "@splidejs/splide/css/default";
