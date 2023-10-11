@@ -17,6 +17,7 @@
     bottom: calc(100vw * -57 / var(--width_base));
     top: calc(100vw * 232 / var(--width_base));
     z-index: 1;
+    left: calc(100vw * 117 / var(--width_base));
 }
 .box-white-1 p{
     color: var(--revaza-brown);

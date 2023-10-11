@@ -54,7 +54,7 @@ $politicas = get_field("listado_de_documentos");
                 ?>
                         <div class="box-document">
                             <p><?php echo $nombre;?></p>
-                            <img src="http://localhost:10089/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.png" alt="">
+                            <img src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.png" alt="">
                             <a href="">DESCARGAR 
                                 <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white"/>
