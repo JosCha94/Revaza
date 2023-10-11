@@ -22,7 +22,6 @@
           <img class="logo" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/CorpRevazaLogoBiselado-1.webp" alt="Logo" />
         </a>
         <div class="navbar-buttons">
-          <!-- <span><img class="open-menu" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/Group-5.png" alt="" /></span> -->
           <svg width="48" height="39" class="open-menu" viewBox="0 0 48 39" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M0 3.12997H48" stroke="#A48054" stroke-width="6" />
             <path d="M0 19.13H48" stroke="#A48054" stroke-width="6" />
