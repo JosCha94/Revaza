@@ -43,7 +43,6 @@ $empresas = get_field("listado_de_empresas");
 </section>
 <div class="ocultar-mov">
     <div class="row-slider ocultar-mov">
-
         <?php
         if (have_rows('slider_logos_empresas')) :
             while (have_rows('slider_logos_empresas')) : the_row();
@@ -79,9 +78,7 @@ $empresas = get_field("listado_de_empresas");
         </div>
     </div>
 </div>
-
-
-<section class="container-main list-empresas">
+<section class="container-main list-empresas mb-menos-140">
     <div class="container">
         <?php
         if (have_rows('listado_de_empresas')) :
