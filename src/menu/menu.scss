@@ -205,7 +205,26 @@ button:focus {
   }
 }
 
-.nav-trans{
-  background:transparent !important;
+.nav-trans {
+  background: transparent !important;
   backdrop-filter: blur(0px);
+}
+
+.navbar-btn-x {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: cal(34);
+  height: cal(34);
+
+  @media (max-width: 670px) {
+    width: cal(31);
+    height: cal(31);
+  }
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
 }
