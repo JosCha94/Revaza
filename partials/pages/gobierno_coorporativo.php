@@ -9,6 +9,8 @@ $texto = get_field("texto");
 $imagen_organigrama = get_field("imagen_organigrama");
 // POLITICAS
 $politicas = get_field("listado_de_documentos");
+$gb1=0;
+$gb2=0;
 ?>
 <main class="">
     <!-- <section class="container-main section-empresas section-gobierno">
@@ -45,6 +47,7 @@ $politicas = get_field("listado_de_documentos");
                     <?php if ($imagenes_ban) : ?>
                         <?php foreach ($imagenes_ban as $imagen) : ?>
                             <?php if ($imagen['dispositivo'] == 'Desktop') : ?>
+                                <?php $gb1++; ?>
                                 <li class="splide__slide gobierno-desk">
                                     <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-gobierno">
                                     <div class="gradient-overlay-gobierno"></div>
@@ -62,6 +65,7 @@ $politicas = get_field("listado_de_documentos");
                     <?php if ($imagenes_ban) : ?>
                         <?php foreach ($imagenes_ban as $imagen) : ?>
                             <?php if ($imagen['dispositivo'] == 'Mobile') : ?>
+                                <?php $gb2++; ?>
                                 <li class="splide__slide gobierno-mov">
                                     <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-gobierno">
                                     <div class="gradient-overlay-gobierno"></div>
@@ -72,8 +76,15 @@ $politicas = get_field("listado_de_documentos");
                 </ul>
             </div>
         </div>
-        <?php if ($imagenes_ban) : ?>
-            <div class="div-banner-gobierno bg-white absolute">
+        <?php if ($gb1 != 0) : ?>
+            <div class="div-banner-gobierno bg-white absolute ocultar-mov">
+                <h1><?= $titulo_ban ?></h1>
+                <p class="p-24 ocultar-mov color-brown "><?= $texto_ban ?></p>
+                <p class="p-24 mostrar-mov color-brown "><?= $texto_ban_mov ?></p>
+            </div>
+        <?php endif; ?>
+        <?php if ($gb2 != 0) : ?>
+            <div class="div-banner-gobierno bg-white absolute mostrar-mov">
                 <h1><?= $titulo_ban ?></h1>
                 <p class="p-24 ocultar-mov color-brown "><?= $texto_ban ?></p>
                 <p class="p-24 mostrar-mov color-brown "><?= $texto_ban_mov ?></p>

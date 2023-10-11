@@ -19,7 +19,8 @@ $discurso = get_field("discurso");
 $nombre = get_field("nombre");
 $puesto = get_field("puesto");
 $imagen_disc = get_field("imagen");
-
+$n1=0;
+$n2=0;
 ?>
 <main class="mb-menos-140">
     <section class="relative">
@@ -29,6 +30,7 @@ $imagen_disc = get_field("imagen");
                     <?php if ($imagenes_ban) : ?>
                         <?php foreach ($imagenes_ban as $imagen) : ?>
                             <?php if ($imagen['dispositivo'] == 'Desktop') : ?>
+                                <?php $n1++; ?>
                                 <li class="splide__slide nosotros-desk">
                                     <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-nosotros">
                                     <div class="gradient-overlay-nosotros"></div>
@@ -46,6 +48,7 @@ $imagen_disc = get_field("imagen");
                     <?php if ($imagenes_ban) : ?>
                         <?php foreach ($imagenes_ban as $imagen) : ?>
                             <?php if ($imagen['dispositivo'] == 'Mobile') : ?>
+                                <?php $n2++; ?>
                                 <li class="splide__slide nosotros-mov">
                                     <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-nosotros">
                                     <div class="gradient-overlay-nosotros"></div>
@@ -56,8 +59,14 @@ $imagen_disc = get_field("imagen");
                 </ul>
             </div>
         </div>
-        <?php if ($imagenes_ban) : ?>
-            <div class="div-banner-nosotros bg-white absolute">
+        <?php if ($n1 != 0) : ?>
+            <div class="div-banner-nosotros bg-white absolute ocultar-mov">
+                <h1><?= $titulo_ban ?></h1>
+                <p class="p-24 color-brown "><?= $texto_ban ?></p>
+            </div>
+        <?php endif; ?>
+        <?php if ($n2 != 0) : ?>
+            <div class="div-banner-nosotros bg-white absolute mostrar-mov">
                 <h1><?= $titulo_ban ?></h1>
                 <p class="p-24 color-brown "><?= $texto_ban ?></p>
             </div>
