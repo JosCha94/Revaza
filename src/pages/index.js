@@ -1,3 +1,5 @@
-import './nosotros/index.js'
-import './inicio/index.js'
-import './trabaja/index.js'
+import './nosotros/nosotros.js'
+import './inicio/inicio.js'
+import './trabaja/trabaja.js'
+import './empresas/empresas.js'
+import './gobierno/gobierno.js'

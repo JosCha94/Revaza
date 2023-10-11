@@ -6,7 +6,6 @@
     --revaza-grey: #DFDFDF;
     --revaza-dark: #1D1B1A;
     --revaza-semi-black: #323232;
-
     @media (max-width: 768px) {
         --width_base: 420;
     }
@@ -23,6 +22,7 @@
 .color-brown {
     color: var(--revaza-brown);
 }
+
 
 body {
     background-color: var(--revaza-white);
