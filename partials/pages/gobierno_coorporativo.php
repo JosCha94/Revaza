@@ -97,7 +97,7 @@ $politicas = get_field("listado_de_documentos");
                         $nombre = get_sub_field('nombre');
                 ?>
                         <div class="box-document">
-                            <div class="mostrar-mov div-box">
+                            <div class="mostrar-mov div-box-gob">
                                 <p><?php echo $nombre; ?></p>
                                 <a href="">DESCARGAR
                                     <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
