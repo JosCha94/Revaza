@@ -106,20 +106,21 @@ $gb2=0;
                 if (have_rows('listado_de_documentos')) :
                     while (have_rows('listado_de_documentos')) : the_row();
                         $nombre = get_sub_field('nombre');
+                        $url = get_sub_field('documento');
                 ?>
                         <div class="box-document">
                             <div class="mostrar-mov div-box-gob">
-                                <p><?php echo $nombre; ?></p>
-                                <a href="">DESCARGAR
+                                <p><?php echo $nombre; ?></p>       
+                                <a href="<?= $url['url']?>" download="<?= $nombre; ?>.pdf">DESCARGAR
                                     <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
                                     </svg>
-                                </a>
+                                </a>                                
                             </div>
 
                             <p class="ocultar-mov"><?php echo $nombre; ?></p>
                             <img src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.png" alt="">
-                            <a href="" class="ocultar-mov">DESCARGAR
+                            <a href="<?= $url['url']?>" download="<?= $nombre; ?>.pdf" class="ocultar-mov">DESCARGAR
                                 <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
                                 </svg>
