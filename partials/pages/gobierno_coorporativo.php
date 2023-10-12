@@ -111,36 +111,20 @@ $gb2 = 0;
                         <div class="box-document">
                             <div class="mostrar-mov div-box-gob">
                                 <p><?php echo $nombre; ?></p>
-                                <?php if ($url) : ?>
-                                    <a href="<?= $url['url'] ?>" download="<?= $nombre; ?>.pdf">DESCARGAR
-                                        <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
-                                        </svg>
-                                    </a>
-                                <?php else : ?>
-                                    <a href="">DESCARGAR
-                                        <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
-                                        </svg>
-                                    </a>
-                                <?php endif; ?>
+                                <a href="<?= $url ? $url['url'] : '' ?>" <?= $url ? 'download="' . $nombre . '.pdf"' : '' ?> >DESCARGAR
+                                    <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
+                                    </svg>
+                                </a>
                             </div>
 
                             <p class="ocultar-mov"><?php echo $nombre; ?></p>
-                            <img src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.png" alt="">
-                            <?php if ($url) : ?>
-                                <a href="<?= $url['url'] ?>" download="<?= $nombre; ?>.pdf" class="ocultar-mov">DESCARGAR
-                                    <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
-                                    </svg>
-                                </a>
-                            <?php else : ?>
-                                <a href="" class="ocultar-mov">DESCARGAR
-                                    <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
-                                    </svg>
-                                </a>
-                            <?php endif; ?>
+                            <img src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.png" alt="documento">
+                            <a href="<?= $url ? $url['url'] : '' ?>" <?= $url ? 'download="' . $nombre . '.pdf"' : '' ?>  class="ocultar-mov">DESCARGAR
+                                <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
+                                </svg>
+                            </a>
                         </div>
                 <?php
                     endwhile;
