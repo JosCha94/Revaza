@@ -56,6 +56,12 @@
             background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(598) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
             text-align: left;
             padding-left: cal(490);
+            font-size: cal(22);
+
+            @media (max-width: 768px) {
+                background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(218) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+                padding-left: cal(122);
+            }
         }
     }
 }
