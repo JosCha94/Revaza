@@ -210,7 +210,7 @@
 
     @media(max-width: 768px) {
         top: cal(56);
-        left: cal(35);
+        left: cal(24);
     }
 }
 
@@ -248,6 +248,7 @@
             font-size: cal(12);
             line-height: cal(16);
             text-align: center;
+            margin-bottom: cal(10);
         }
     }
 
@@ -286,7 +287,7 @@
     @media(max-width: 768px) {
         width: cal(283);
         height: cal(9);
-        margin-top: cal(18);
+        margin-top: cal(0);
     }
 }
 
@@ -298,7 +299,7 @@
     border-left: cal(1) solid var(--revaza-brown);
 
     @media(max-width: 768px) {
-        height: cal(35);
+        height: cal(30);
     }
 }
 
@@ -311,7 +312,7 @@
     left: cal(380);
 
     @media(max-width: 768px) {
-        top: cal(228);
+        top: cal(206);
         left: cal(73);
     }
 
@@ -336,10 +337,11 @@
         @media(max-width: 768px) {
             width: cal(38);
             height: cal(38);
-            font-size: cal(18);
-            line-height: cal(22);
+            font-size: cal(6);
+            line-height: cal(10);
             padding-left: cal(2);
             padding-right: cal(2);
+            font-weight: 700;
         }
     }
 
@@ -378,10 +380,11 @@
     @media(max-width: 768px) {
         width: cal(38);
         height: cal(38);
-        font-size: cal(18);
-        line-height: cal(22);
+        font-size: cal(6);
+        line-height: cal(10);
         padding-left: cal(2);
         padding-right: cal(2);
+        font-weight: 700;
     }
 }
 
