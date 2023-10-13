@@ -53,9 +53,15 @@
         }
 
         input[type="submit"] {
-            background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(598) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+            background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(583) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
             text-align: left;
-            padding-left: cal(490);
+            padding-left: cal(480);
+            font-size: cal(22);
+
+            @media (max-width: 768px) {
+                background: url('data:image/svg+xml;utf8,<svg width="16" height="20" xmlns="http://www.w3.org/2000/svg"><path d="M16 10L0.25 19.0933 0.25 0.906733L16 10Z" fill="white"/></svg>') cal(218) center/cal(16) no-repeat, var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+                padding-left: cal(122);
+            }
         }
     }
 }
@@ -67,6 +73,11 @@
     @media (max-width: 768px) {
         margin-top: cal(73);
         padding-bottom: cal(132);
+    }
+
+    h2{
+        font-size: cal(40);
+        line-height: cal(48);
     }
 
     .redes {
@@ -205,6 +216,6 @@
 }
 
 .wpcf7-response-output {
-    color: red;
-    border: solid 1px red !important;
+    color: white;
+    border: solid 1px white !important;
 }

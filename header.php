@@ -38,7 +38,7 @@
           <a href="<?php echo get_home_url(); ?>/">
             <img class="logo" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/CorpRevazaLogoBiselado-1.webp" alt="Logo" />
           </a>
-          <div class="navbar-buttons">
+          <div class="navbar-btn-x">
             <svg width="41" height="39" class="close-menu" viewBox="0 0 41 39" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M4.05859 2.52945L37.9997 36.4706" stroke="#A48054" stroke-width="6" />
               <path d="M3 36.8313L36.9411 2.89021" stroke="#A48054" stroke-width="6" />

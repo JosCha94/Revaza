@@ -58,6 +58,7 @@
     font-weight: 300;
     line-height: normal;
     margin-top: calc(100vw * 16 / var(--width_base));
+    margin-bottom: cal(61);
 }
 
 .organigrama {
@@ -127,6 +128,7 @@
 .box-document img {
     width: calc(100vw * 250 / var(--width_base));
     height: auto;
+    margin-left: cal(20);
 
     @media(max-width: 768px) {
         width: 50%;
@@ -147,14 +149,13 @@
         font-size: cal(18);
         line-height: cal(21);
         text-wrap: nowrap;
-
-
     }
 }
 
 .box-document svg {
     width: calc(100vw * 21 / var(--width_base));
     height: calc(100vw * 21 / var(--width_base));
+
     @media(max-width: 768px) {
         width: cal(19);
         height: cal(19);
@@ -182,3 +183,301 @@
     /* Para permitir hacer clic en la imagen subyacente */
 
 }
+
+// ORGANIGRAMA
+
+.row-1 {
+    width: cal(962);
+    height: cal(80);
+    background: var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: cal(237);
+
+    @media(max-width: 768px) {
+        width: cal(210);
+        height: cal(17.5);
+        margin-top: cal(138);
+    }
+}
+
+.flex-row {
+    display: flex;
+    justify-content: space-evenly;
+    position: absolute;
+    top: cal(120);
+    left: cal(160);
+
+    @media(max-width: 768px) {
+        top: cal(56);
+        left: cal(24);
+    }
+}
+
+.card {
+    width: cal(462);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    @media(max-width: 768px) {
+        width: cal(101);
+    }
+
+    h3 {
+        color: var(--revaza-brown);
+        text-align: center;
+        font-family: Tinos;
+        font-size: cal(36);
+        font-style: normal;
+        font-weight: 700;
+        line-height: cal(43);
+
+        @media(max-width: 768px) {
+            font-size: cal(18);
+            line-height: cal(24);
+        }
+    }
+
+    p {
+        font-size: cal(18);
+        margin-top: auto;
+        margin-bottom: cal(22);
+
+        @media(max-width: 768px) {
+            font-size: cal(12);
+            line-height: cal(16);
+            text-align: center;
+            margin-bottom: cal(10);
+        }
+    }
+
+    .div-img-organigrama {
+        width: cal(240);
+        height: cal(240);
+        background: var(--revaza-linear, linear-gradient(180deg, #CCA36E 0%, #906F47 100%));
+        border-radius: 50%;
+        padding: cal(10);
+
+        @media(max-width: 768px) {
+            width: cal(72);
+            height: cal(72);
+            padding: cal(2);
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 50%;
+        }
+    }
+}
+
+.row-2 {
+    width: cal(1294);
+    height: cal(40);
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: cal(85);
+    border-left: cal(1) solid var(--revaza-brown);
+    border-right: cal(1) solid var(--revaza-brown);
+    border-bottom: cal(1) solid var(--revaza-brown);
+
+    @media(max-width: 768px) {
+        width: cal(302);
+        height: cal(9);
+        margin-top: cal(25);
+    }
+}
+
+.col-1 {
+    height: cal(160);
+    width: cal(1);
+    margin-right: auto;
+    margin-left: auto;
+    border-left: cal(1) solid var(--revaza-brown);
+
+    @media(max-width: 768px) {
+        height: cal(40);
+    }
+}
+
+.flex-row-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: cal(520);
+    left: cal(380);
+
+    @media(max-width: 768px) {
+        top: cal(231);
+        left: cal(54);
+    }
+
+    .ball-black {
+        width: cal(174);
+        height: cal(174);
+        background: var(--revaza-semi-black);
+        border-radius: 50%;
+        color: var(--revaza-white);
+        display: flex;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        font-size: cal(20);
+        font-weight: 800;
+        line-height: cal(24);
+        font-family: Lato;
+        font-style: normal;
+        padding-left: cal(10);
+        padding-right: cal(10);
+
+        @media(max-width: 768px) {
+            width: cal(58);
+            height: cal(58);
+            font-size: cal(7);
+            line-height: cal(10);
+            font-weight: 700;
+        }
+    }
+
+    .row-3 {
+        width: cal(594);
+        height: cal(1);
+        border-bottom: cal(1) solid var(--revaza-brown);
+
+        @media(max-width: 768px) {
+            width: cal(130);
+        }
+    }
+
+}
+
+.ball-dorada {
+    margin-right: auto;
+    margin-left: auto;
+    width: cal(174);
+    height: cal(174);
+    background: var(--revaza-brown);
+    border-radius: 50%;
+    color: var(--revaza-white);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: cal(20);
+    font-weight: 800;
+    line-height: cal(24);
+    font-family: Lato;
+    font-style: normal;
+    padding-left: cal(10);
+    padding-right: cal(10);
+
+    @media(max-width: 768px) {
+        width: cal(58);
+        height: cal(58);
+        font-size: cal(7);
+        line-height: cal(10);
+        font-weight: 700;
+    }
+}
+
+.col-2 {
+    height: cal(40);
+    width: cal(1);
+    margin-right: auto;
+    margin-left: auto;
+    border-left: cal(1) solid var(--revaza-brown);
+
+    @media(max-width: 768px) {
+        height: cal(8);
+    }
+}
+
+.row-x3 {
+    margin-left: auto;
+    margin-right: auto;
+    width: cal(886);
+
+    @media(max-width: 768px) {
+        width: cal(270);
+    }
+
+    .row-4:first-child {
+        border-left: cal(1) solid var(--revaza-brown);
+    }
+
+    .row-4 {
+        width: cal(295.3);
+        height: cal(33);
+        border-top: cal(1) solid var(--revaza-brown);
+        border-right: cal(1) solid var(--revaza-brown);
+
+        @media(max-width: 768px) {
+            width: cal(90);
+            height: cal(7);
+        }
+    }
+}
+
+.col-3 {
+    height: cal(48);
+    width: cal(1);
+    margin-right: auto;
+    margin-left: auto;
+    border-left: cal(1) solid var(--revaza-brown);
+
+    @media(max-width: 768px) {
+        height: cal(10);
+    }
+}
+
+.flex-row-3 {
+    display: flex;
+    column-gap: cal(120);
+    width: cal(1050);
+    margin-right: auto;
+    margin-left: auto;
+
+    @media(max-width: 768px) {
+        column-gap: cal(30);
+        width: cal(340);
+        margin-left: cal(16);
+    }
+}
+
+.ball-gray {
+    width: cal(174);
+    height: cal(174);
+    background: var(--revaza-gray);
+    border-radius: 50%;
+    color: var(--revaza-black);
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: cal(20);
+    font-weight: 800;
+    line-height: cal(24);
+    font-family: Lato;
+    font-style: normal;
+    padding-left: cal(10);
+    padding-right: cal(10);
+
+    @media(max-width: 768px) {
+        width: cal(58);
+        height: cal(58);
+        font-size: cal(7);
+        line-height: cal(10);
+        font-weight: 700;
+    }
+}
+
+.flex-col {
+    display: flex;
+    flex-direction: column;
+}
+
+// ORGANIGRAMA - END

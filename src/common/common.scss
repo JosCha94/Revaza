@@ -3,7 +3,7 @@
     --revaza-brown: #987532;
     --revaza-black: #000;
     --revaza-white: #fff;
-    --revaza-grey: #DFDFDF;
+    --revaza-gray: #DFDFDF;
     --revaza-dark: #1D1B1A;
     --revaza-semi-black: #323232;
     @media (max-width: 768px) {
@@ -130,7 +130,7 @@ h4 {
 }
 
 .h1-home {
-    color: var(--revaza-grey);
+    color: var(--revaza-gray);
     font-family: Tinos;
     font-size: calc(100vw*(40/var(--width_base)));
     font-style: normal;
@@ -204,3 +204,7 @@ h4 {
         display: none;
     }
 }
+
+// *{
+//     outline: 1px solid red;
+// }

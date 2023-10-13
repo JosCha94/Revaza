@@ -5,8 +5,8 @@ $texto_ban = get_field("texto_descriptivo");
 $texto_ban_mov = get_field("texto_descriptivo_mobile");
 // EMPRESAS
 $empresas = get_field("listado_de_empresas");
-$e1=0;
-$e2=0;
+$e1 = 0;
+$e2 = 0;
 ?>
 <main class="mb-menos-140">
     <section class="container-main section-empresas">
@@ -59,7 +59,7 @@ $e2=0;
             </div>
         <?php endif; ?>
     </section>
-    <div class="ocultar-mov <?= ($e1 != 0) ? '' : 'pt-120'?>">
+    <div class="ocultar-mov <?= ($e1 != 0) ? '' : 'pt-120' ?>">
         <div class="row-slider ocultar-mov">
             <?php
             if (have_rows('slider_logos_empresas')) :
@@ -78,7 +78,7 @@ $e2=0;
             ?>
         </div>
     </div>
-    <div class="mostrar-mov <?= ($e2 != 0) ? '' : 'pt-120'?>">
+    <div class="mostrar-mov <?= ($e2 != 0) ? '' : 'pt-120' ?>">
         <div class="row-slider splide" id="splide-empresas">
             <div class="splide__track">
                 <ul class="splide__list">
@@ -120,9 +120,9 @@ $e2=0;
                             <img src="<?php echo $logo_de_la_empresa['url']; ?>" alt="">
                         </div>
                     </div>
-            <?php
-                endwhile;
-            else :
+                <?php endwhile; ?>
+            <?php else :
+            // Do something...
             endif;
             ?>
         </div>
