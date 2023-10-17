@@ -11,6 +11,9 @@ $directorio = get_field("directorio");
 $circulo_negro = get_field("circulos_negros");
 $circulo_dorado = get_field("circulo_dorado");
 $circulo_plomo = get_field("circulos_plomos");
+$comercial = get_field("comercial");
+$ventas = get_field("ventas");
+$financiero = get_field("financiero");
 
 // POLITICAS
 $politicas = get_field("listado_de_documentos");
@@ -76,16 +79,16 @@ $gb2 = 0;
             <div class="relative">
                 <h3 class="color-brown text-center"><?= $titulo ?></h3>
                 <div class="row-1">
-                </div>                
-                <div class="flex-row">  
-                    <?php foreach ($directorio as $persona): ?>
-                    <div class="card">
-                        <h3 class="color-brown text-center"><?= $persona['nombre']?></h3>
-                        <p><?= $persona['cargo']?></p>
-                        <div class="div-img-organigrama">
-                            <img src="<?= $persona['foto']['url']?>" alt="<?= $persona['nombre']?>">
+                </div>
+                <div class="flex-row">
+                    <?php foreach ($directorio as $persona) : ?>
+                        <div class="card">
+                            <h3 class="color-brown text-center"><?= $persona['nombre'] ?></h3>
+                            <p><?= $persona['cargo'] ?></p>
+                            <div class="div-img-organigrama">
+                                <img src="<?= $persona['foto']['url'] ?>" alt="<?= $persona['nombre'] ?>">
+                            </div>
                         </div>
-                    </div>
                     <?php endforeach; ?>
 
                 </div>
@@ -103,17 +106,54 @@ $gb2 = 0;
                     <div class="row-4"></div>
                     <div class="row-4"></div>
                 </div>
-                <div class="flex-row-3">
+                <div class="flex-row-3 relative">
                     <div class="ball-gray"><?= ($circulo_plomo['text_col_1']) ? $circulo_plomo['text_col_1'] : '' ?></div>
-                    <div class="flex-col">
-                        <div class="ball-gray"><?= ($circulo_plomo['text_col_2-1']) ? $circulo_plomo['text_col_2-1'] : '' ?></div>
-                        <div class="col-3"></div>
-                        <div class="ball-gray"><?= ($circulo_plomo['text_col_2-2']) ? $circulo_plomo['text_col_2-2'] : '' ?></div>
+                    <div class="flex-col ">
+                        <div class="ball-gray"><?= ($circulo_plomo['text_col_2']) ? $circulo_plomo['text_col_2'] : '' ?></div>
+                        <div class="jefatura-comercial absolute">
+                            <div class="col-3 ext"></div>
+                            <div class="flex-col ext-2">
+                                <span class="first-span"><?= ($comercial['titulo']) ? $comercial['titulo'] : '' ?></span>
+                                <div class="col-3 ext extx"></div>
+                            </div>
+                            <div class="flex row-x3  sub-row">
+                                <div class="row-4"></div>
+                                <div class="row-4"></div>
+                                <div class="row-4"></div>
+                            </div>
+                            <div class="flex-row-3 sub-row2">
+                                <span class="text-span"><?= ($comercial['jefaturas']['jefatura_1']) ? $comercial['jefaturas']['jefatura_1'] : '' ?></span>
+                               <span class="text-span"><?= ($comercial['jefaturas']['jefatura_2']) ? $comercial['jefaturas']['jefatura_2'] : '' ?></span>
+                               <span class="text-span"><?= ($comercial['jefaturas']['jefatura_3']) ? $comercial['jefaturas']['jefatura_3'] : '' ?></span>
+                               <span class="text-span"><?= ($comercial['jefaturas']['jefatura_4']) ? $comercial['jefaturas']['jefatura_4'] : '' ?></span>
+                            </div>
+                            <div class="rows-ventas">
+                                <div class="col-3"></div>
+                                <div class="row-4"></div>
+                                <div class="flex-row-3 ">
+                                    <span class="text-span"><?= ($ventas['texto_ventas_1']) ? $ventas['texto_ventas_1'] : '' ?></span>
+                                    <span class="text-span"><?= ($ventas['texto_ventas_2']) ? $ventas['texto_ventas_2'] : '' ?></span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                     <div class="ball-gray"><?= ($circulo_plomo['text_col_3']) ? $circulo_plomo['text_col_3'] : '' ?></div>
-                    <div class="ball-gray"><?= ($circulo_plomo['text_col_4']) ? $circulo_plomo['text_col_4'] : '' ?></div>
+                    <div class="flex-col">
+                        <div class="ball-gray"><?= ($circulo_plomo['text_col_4']) ? $circulo_plomo['text_col_4'] : '' ?></div>
+                        <div class="rows-financiero absolute">
+                            <div class="col-3"></div>
+                            <div class="flex">
+                                <div class="row-4"></div>
+                                <div class="row-4"></div>
+                            </div>
+                            <div class="flex-row-3 ">
+                                <span class="text-span"><?= ($financiero['texto_financiero_1']) ? $financiero['texto_financiero_1'] : '' ?></span>
+                                <span class="text-span"><?= ($financiero['texto_financiero_1']) ? $financiero['texto_financiero_1'] : '' ?></span>
+                                <span class="text-span"><?= ($financiero['texto_financiero_1']) ? $financiero['texto_financiero_1'] : '' ?></span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -137,7 +177,7 @@ $gb2 = 0;
                                 </a>
                             </div>
                             <p class="ocultar-mov"><?php echo $nombre; ?></p>
-                            <img src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.png" alt="documento">
+                            <img src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/POLITICA-ANTICORRUPCION-1-1.webp" alt="documento">
                             <a href="<?= $url ? $url['url'] : '' ?>" <?= $url ? 'download="' . $nombre . '.pdf"' : '' ?> class="ocultar-mov">DESCARGAR
                                 <svg width="19" height="17" viewBox="0 0 19 17" fill="none" xmlns="http://www.w3.org/2000/svg">
                                     <path d="M9.5 16.4922L0.406736 0.742186L18.5933 0.742187L9.5 16.4922Z" fill="white" />
