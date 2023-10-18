@@ -77,7 +77,8 @@ $n2=0;
         <div class="div-socios">
             <?php foreach ($socios as $socio) : ?>
                 <div class="card-socio h-auto w-auto flex-col">
-                    <img src="<?= $socio['imagen']['url'] ?>" alt="<?= $socio['imagen']['alt'] ?>">
+                    <img class="socio-a" src="<?= $socio['imagen']['url'] ?>" alt="<?= $socio['imagen']['alt'] ?>">
+                    <img class="socio-b" src="<?= $socio['imagen_hover']['url'] ?>" alt="<?= $socio['imagen_hover']['alt'] ?>">
                     <div class="div-card text-center">
                         <h3 class="color-white"><?= $socio['nombre'] ?></h3>
                         <p class="color-white p-24"><?= $socio['puesto'] ?></p>

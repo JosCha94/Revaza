@@ -45,3 +45,15 @@ if($('#splide_pilares').length > 0){
   });
   splide_pilares.mount();
   }
+
+  $(document).ready(function() {
+    $('.card-socio').mouseenter(function() {
+        $(this).find('.socio-a').css('display', 'none');
+        $(this).find('.socio-b').css('display', 'block');
+    });
+
+    $('.card-socio').mouseleave(function() {
+        $(this).find('.socio-a').css('display', 'block');
+        $(this).find('.socio-b').css('display', 'none');
+    });
+});

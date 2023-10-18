@@ -51,3 +51,15 @@ if($('#splide-empresas').length > 0){
     });
     splide_empresas.mount({ AutoScroll });
     }
+
+    $(document).ready(function() {
+      $('.row-slider-div').mouseenter(function() {
+          $(this).find('.logo-b').css('display', 'none');
+          $(this).find('.logo-d').css('display', 'block');
+      });
+  
+      $('.row-slider-div').mouseleave(function() {
+          $(this).find('.logo-b').css('display', 'block');
+          $(this).find('.logo-d').css('display', 'none');
+      });
+  });
