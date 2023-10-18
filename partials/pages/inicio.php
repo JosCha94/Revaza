@@ -8,9 +8,16 @@
                         $logo = get_sub_field('logo');
                         $frase = get_sub_field('frase');
                         $imagen = get_sub_field('imagen_de_fondo');
+                        $imagen_mov = get_sub_field('imagen_de_fondo_movil');
                 ?>
                         <div class="splide__slide">
-                            <div class="img-banners" style="background-image: linear-gradient(90deg, #1D1B1A 8.03%, rgba(57, 53, 47, 0.00) 82.97%), url(<?php echo $imagen['url']; ?>)">
+                            <div class="img-banners ocultar-mov" style="background-image: linear-gradient(90deg, #1D1B1A 8.03%, rgba(57, 53, 47, 0.00) 82.97%), url(<?php echo $imagen['url']; ?>)">
+                                <div class="box-inicio">
+                                    <h1 class="h1-home"><?= $frase; ?></h1>
+                                    <img src="<?php echo $logo['url']; ?>" alt="">
+                                </div>
+                            </div>
+                            <div class="img-banners mostrar-mov" style="background-image: linear-gradient(90deg, #1D1B1A 8.03%, rgba(57, 53, 47, 0.00) 82.97%), url(<?php echo $imagen_mov['url']; ?>)">
                                 <div class="box-inicio">
                                     <h1 class="h1-home"><?= $frase; ?></h1>
                                     <img src="<?php echo $logo['url']; ?>" alt="">
