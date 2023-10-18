@@ -47,7 +47,7 @@
                 line-height: cal(40);
             }
         }
-
+        select,
         input {
             width: 100%;
         }
@@ -218,4 +218,8 @@
 .wpcf7-response-output {
     color: white;
     border: solid 1px white !important;
+}
+
+.sec-t1 .form select option:first-child{
+    color: gray
 }

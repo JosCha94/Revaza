@@ -391,3 +391,30 @@
     pointer-events: none; /* Para permitir hacer clic en la imagen subyacente */
    
 }
+
+.socio-b{
+    display: none;
+}
+
+.card-pilar,
+.card-socio{
+    opacity: 0;
+}
+
+
+
+.cssanimation, .cssanimation span {
+    animation-duration: 1.25s;
+    animation-fill-mode: both;
+}
+
+.cssanimation span { display: inline-block }
+
+.fadeInBottom { animation-name: fadeInBottom }
+@keyframes fadeInBottom {
+    from {
+        opacity: 0;
+        transform: translateY(100%);
+    }
+    to { opacity: 1 }
+}

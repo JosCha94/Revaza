@@ -35,7 +35,7 @@
                 line-height: cal(40);
             }
         }
-
+        select,
         input {
             width: 100%;
         }
@@ -86,4 +86,8 @@
             }
         }
     }
+}
+
+.sec-c1 .form select option:first-child{
+    color: gray
 }

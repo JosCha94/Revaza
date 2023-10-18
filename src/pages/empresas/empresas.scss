@@ -105,7 +105,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100%;
+    height: auto;
 }
 
 .div-empresa {
@@ -117,19 +117,7 @@
 }
 
 .logo-d {
-    transition: all 1s ease-in;
-}
-
-.logo-d {
-    display: none;
-}
-
-.logo-b:hover~.logo-d {
-    display: block !important;
-}
-
-.logo-b:hover {
-    display: none;
+       display: none;
 }
 
 .list-empresas {
@@ -228,4 +216,8 @@
 
 .pt-120{
     padding-top:cal(120);
+}
+
+.box-empresas{
+    opacity: 0;
 }
