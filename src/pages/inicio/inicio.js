@@ -6,7 +6,7 @@ if ($('#banner-home').length > 0) {
         type: "fade",
         perPage: 1,
         arrows: false,
-        pagination: false,
+        pagination: true,
         autoplay: true,
         rewind: true,
         rewindSpeed: 1000,
