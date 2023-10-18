@@ -97,8 +97,9 @@ $e2 = 0;
         </div>
     </div>
     <section class="container-main list-empresas">
-        <div class="container">
+        <div class="container empresas">
             <?php
+            $idx = 1;
             if (have_rows('listado_de_empresas')) :
                 while (have_rows('listado_de_empresas')) : the_row();
                     $nombre = get_sub_field('nombre');
@@ -106,7 +107,7 @@ $e2 = 0;
                     $url = get_sub_field('url_de_la_empresa');
                     $logo_de_la_empresa = get_sub_field('logo_de_la_empresa');
             ?>
-                    <div class="box-empresas">
+                    <div class="box-empresas emp<?= $idx ?>">
                         <div class="texto-empresa">
                             <p class="title-empresa"><?php echo $nombre; ?></p>
                             <p class="subtitle-empresa"><?php echo $detalle; ?></p>
@@ -120,6 +121,7 @@ $e2 = 0;
                             <img src="<?php echo $logo_de_la_empresa['url']; ?>" alt="">
                         </div>
                     </div>
+                    <?php $idx++; ?>
                 <?php endwhile; ?>
             <?php else :
             // Do something...

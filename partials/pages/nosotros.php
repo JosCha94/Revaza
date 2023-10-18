@@ -109,7 +109,7 @@ $n2=0;
             <div class="div-pilares">
                 <?php foreach ($pilares as $key => $pilar) : ?>
                     <?php if ($key == 0) : ?>
-                        <div class="card-pilar h-auto w-auto mt-300 flex-col pilar<?= $key ?>">
+                        <div class="card-pilar h-auto w-auto mt-300 flex-col">
                             <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
                             <div class="div-card text-center">
                                 <h4><?= $pilar['nombre'] ?></h4>
@@ -118,7 +118,7 @@ $n2=0;
                             </div>
                         </div>
                     <? elseif ($key == 1) : ?>
-                        <div class="card-pilar h-auto w-auto flex-col pilar<?= $key ?>">
+                        <div class="card-pilar h-auto w-auto flex-col">
                             <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
                             <div class="div-card text-center">
                                 <h4><?= $pilar['nombre'] ?></h4>
@@ -127,7 +127,7 @@ $n2=0;
                             </div>
                         </div>
                     <? elseif ($key == 2) : ?>
-                        <div class="card-pilar h-auto w-auto mt-300 flex-col pilar<?= $key ?>">
+                        <div class="card-pilar h-auto w-auto mt-300 flex-col">
                             <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
                             <div class="div-card text-center">
                                 <h4><?= $pilar['nombre'] ?></h4>
@@ -136,7 +136,7 @@ $n2=0;
                             </div>
                         </div>
                     <? elseif ($key == 3) : ?>
-                        <div class="card-pilar h-auto w-auto ml-581 mt--300 flex-col pilar<?= $key ?>">
+                        <div class="card-pilar h-auto w-auto ml-581 mt--300 flex-col">
                             <img src="<?= $pilar['imagen']['url'] ?>" alt="<?= $pilar['imagen']['alt'] ?>">
                             <div class="div-card text-center">
                                 <h4><?= $pilar['nombre'] ?></h4>

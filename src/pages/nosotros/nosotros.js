@@ -64,25 +64,11 @@ $(document).ready(function () {
       $('.card-socio').addClass('cssanimation sequence fadeInBottom');
     }
 
-    let pilarPosition0 = $('.pilar0').offset().top;
-    if (scrollPosition >= (pilarPosition0 - 600)) {
-      $('.pilar0').addClass('cssanimation sequence fadeInBottom');
-
-    }
-
-    let pilarPosition1 = $('.pilar1').offset().top;
-    if (scrollPosition >= (pilarPosition1 - 600)) {
-      $('.pilar1').addClass('cssanimation sequence fadeInBottom');
-    }
-
-    let pilarPosition2 = $('.pilar2').offset().top;
-    if (scrollPosition >= (pilarPosition2 - 600)) {
-      $('.pilar2').addClass('cssanimation sequence fadeInBottom');
-    }
-
-    let pilarPosition3 = $('.pilar3').offset().top;
-    if (scrollPosition >= (pilarPosition3 - 600)) {
-      $('.pilar3').addClass('cssanimation sequence fadeInBottom');
-    }
+    $('.card-pilar').each(function() {
+      let pilarPosition = $(this).offset().top;
+      if (scrollPosition >= (pilarPosition - 600)) {
+        $(this).addClass('cssanimation sequence fadeInBottom');
+      }
+    });
   });
 });
