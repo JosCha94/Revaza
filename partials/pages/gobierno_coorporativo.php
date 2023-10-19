@@ -76,7 +76,7 @@ $gb2 = 0;
         <div class="container">
             <h2>ORGANIGRAMA</h2>
             <p><?php echo $texto ?></p>
-            <div class="relative">
+            <div class="relative chart">
                 <h3 class="color-brown text-center"><?= $titulo ?></h3>
                 <div class="row-1">
                 </div>
@@ -104,7 +104,7 @@ $gb2 = 0;
                 <div class="flex row-x3">
                     <div class="row-4"></div>
                     <div class="row-4"></div>
-                    <div class="row-4"></div>
+                    <div class="row-5"></div>
                 </div>
                 <div class="flex-row-3 relative">
                     <div class="ball-gray"><?= ($circulo_plomo['text_col_1']) ? $circulo_plomo['text_col_1'] : '' ?></div>
@@ -137,8 +137,11 @@ $gb2 = 0;
                             </div>
                         </div>
                     </div>
-                    <div class="ball-gray"><?= ($circulo_plomo['text_col_3']) ? $circulo_plomo['text_col_3'] : '' ?></div>
-                    <div class="flex-col">
+                    <div class="flex-col div-rh">
+                    <div class="col-3"></div>
+                    <span class="text-span w-span"><?= ($circulo_plomo['text_col_3']) ? $circulo_plomo['text_col_3'] : '' ?></span>
+                    </div>
+                    <div class="flex-col div-financiero">
                         <div class="ball-gray"><?= ($circulo_plomo['text_col_4']) ? $circulo_plomo['text_col_4'] : '' ?></div>
                         <div class="rows-financiero absolute">
                             <div class="col-3"></div>
@@ -148,8 +151,8 @@ $gb2 = 0;
                             </div>
                             <div class="flex-row-3 ">
                                 <span class="text-span"><?= ($financiero['texto_financiero_1']) ? $financiero['texto_financiero_1'] : '' ?></span>
-                                <span class="text-span"><?= ($financiero['texto_financiero_1']) ? $financiero['texto_financiero_1'] : '' ?></span>
-                                <span class="text-span"><?= ($financiero['texto_financiero_1']) ? $financiero['texto_financiero_1'] : '' ?></span>
+                                <span class="text-span"><?= ($financiero['texto_financiero_2']) ? $financiero['texto_financiero_2'] : '' ?></span>
+                                <span class="text-span"><?= ($financiero['texto_financiero_3']) ? $financiero['texto_financiero_3'] : '' ?></span>
                             </div>
                         </div>
                     </div>
