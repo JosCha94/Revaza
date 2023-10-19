@@ -14,7 +14,7 @@ $redes = get_field("redes");
         </div>
     </section>
     <section class="sec-c2 p-24 text-center container">
-        <h2 class="color-white"><?= $titulo_redes ?></h2>
+        <!-- <h2 class="color-white"><?= $titulo_redes ?></h2>
         <div class="redes flex">
             <?php if ($redes) : ?>
                 <?php foreach ($redes as $red) : ?>
@@ -23,6 +23,6 @@ $redes = get_field("redes");
                     </a>
                 <?php endforeach; ?>
             <?php endif; ?>
-        </div>
+        </div> -->
     </section>
 </main>
