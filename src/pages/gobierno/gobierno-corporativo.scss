@@ -110,6 +110,19 @@
         // padding-right: cal(26);
     }
 }
+.box-document:hover{
+    background-color: var(--revaza-black);
+}
+.box-document:hover a {
+    color: var(--revaza-brown);
+    text-decoration: underline !important;
+    text-underline-offset: cal(5) !important;
+}
+
+.box-document:hover a svg path{
+    fill: var(--revaza-brown);
+}
+
 
 .div-box-gob {
     width: 50%;
@@ -758,3 +771,4 @@
     }
 }
 // ORGANIGRAMA - END
+
