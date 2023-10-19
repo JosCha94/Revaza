@@ -97,7 +97,8 @@ $n2=0;
         </div>
     </section>
     <section class="relative h-auto w-auto banner2">
-        <img src="<?= $imagen_ban2['url'] ?>" alt="<?= $imagen_ban2['alt'] ?>">
+        <div class="img-banner2" style="background-image:url(<?= $imagen_ban2['url'] ?>)">
+        </div>
         <div class="p-36 absolute color-white texto-div text-center">
             <?= $texto_ban2 ?>
         </div>
