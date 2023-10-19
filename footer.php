@@ -12,14 +12,14 @@ $facebook = get_field('link_facebbok', 139);
 ?>
 <div class="footer container-main">
     <img class="logo-footer" src="<?php echo $logo['url'] ?>" alt="">
-    <div class="out-footer">
+    <!-- <div class="out-footer">
         <div class="into-footer">
         <a href="<?php echo get_home_url(); ?>/nosotros">NOSOTROS</a>
         <a href="<?php echo get_home_url(); ?>/empresas">EMPRESAS</a>
         <a href="<?php echo get_home_url(); ?>/gobierno-corporativo">GOBIERNO CORPORATIVO</a>
         <a href="<?php echo get_home_url(); ?>/contacto">CONTACTO</a>
         </div>
-    </div>
+    </div> -->
     <div class="out-footer out-footer-2">
         <div class="into-footer-2">
         <a href="<?php echo get_home_url(); ?>/trabaja-con-nosotros">Trabaja con nosotros</a>

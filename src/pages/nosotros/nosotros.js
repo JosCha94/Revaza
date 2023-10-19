@@ -59,16 +59,39 @@ $(document).ready(function () {
 
   $(window).scroll(function () {
     let scrollPosition = $(window).scrollTop();
-    let socioPosition = $('.card-socio').offset().top;
-    if (scrollPosition > (socioPosition - 400)) {
-      $('.card-socio').addClass('cssanimation sequence fadeInBottom');
-    }
 
-    $('.card-pilar').each(function() {
+    $('.card-socio').each(function () {
+      let socioPosition = $(this).offset().top;
+      if (scrollPosition > (socioPosition - 400)) {
+        $(this).addClass('cssanimation sequence fadeInBottom');
+      }
+    });
+
+    $('.card-pilar').each(function () {
       let pilarPosition = $(this).offset().top;
       if (scrollPosition >= (pilarPosition - 600)) {
         $(this).addClass('cssanimation sequence fadeInBottom');
       }
     });
+
+    $('.subdiv-perfil').each(function () {
+      let perfilPosition = $(this).offset().top;
+      if (scrollPosition >= (perfilPosition - 600)) {
+        $(this).addClass('cssanimation sequence fadeInBottom');
+      }
+    });
+
+    $('.subdiv-perfil').each(function () {
+      let perfilPosition = $(this).offset().top;
+      if (scrollPosition >= (perfilPosition - 600)) {
+        $(this).addClass('cssanimation sequence fadeInBottom');
+      }
+    });
+
+    let disPosition = $('.img-discurso').offset().top;
+    if (scrollPosition >= (disPosition - 600)) {
+      $('.img-discurso').addClass('cssanimation sequence fadeInBottom');
+    }
+
   });
 });

@@ -80,6 +80,10 @@
 .listado-documentos {
     padding-top: calc(100vw * 157 / var(--width_base));
 
+    @media(max-width: 768px) {
+        padding-top: cal(0);
+    }
+
 }
 
 .box-document {
@@ -216,7 +220,7 @@
 
     @media(max-width: 768px) {
         top: cal(56);
-        left: cal(24);
+        left: cal(53);
     }
 }
 
@@ -298,6 +302,7 @@
         width: cal(302);
         height: cal(9);
         margin-top: cal(25);
+        margin-left: cal(14);
     }
 }
 
@@ -309,7 +314,8 @@
     border-left: cal(1) solid var(--revaza-brown);
 
     @media(max-width: 768px) {
-        height: cal(40);
+        height: cal(44);
+        margin-left: cal(167)
     }
 }
 
@@ -322,8 +328,8 @@
     left: cal(380);
 
     @media(max-width: 768px) {
-        top: cal(231);
-        left: cal(54);
+        top: cal(221);
+        left: cal(84);
     }
 
     .ball-black {
@@ -391,6 +397,7 @@
         font-size: cal(7);
         line-height: cal(10);
         font-weight: 700;
+        margin-left: cal(138);
     }
 }
 
@@ -403,16 +410,18 @@
 
     @media(max-width: 768px) {
         height: cal(8);
+        margin-left: cal(167);
     }
 }
 
 .row-x3 {
     margin-left: auto;
     margin-right: auto;
-    width: cal(886);
+    width: cal(1181);
 
     @media(max-width: 768px) {
-        width: cal(270);
+        width: cal(330);
+        margin-left: cal(-12)
     }
 
     .row-4:first-child {
@@ -434,6 +443,18 @@
     }
 }
 
+.row-5 {
+    width: cal(530.6);
+    height: cal(33);
+    border-top: cal(1) solid var(--revaza-brown);
+    border-right: cal(1) solid var(--revaza-brown);
+
+    @media(max-width: 768px) {
+        width: cal(150);
+        height: cal(7);
+    }
+}
+
 .col-3 {
     height: cal(48);
     width: cal(1);
@@ -449,14 +470,14 @@
 .flex-row-3 {
     display: flex;
     column-gap: cal(120);
-    width: cal(1050);
+    width: cal(1345);
     margin-right: auto;
     margin-left: auto;
 
     @media(max-width: 768px) {
         column-gap: cal(30);
-        width: cal(340);
-        margin-left: cal(16);
+        width: cal(400);
+        margin-left: cal(-39);
     }
 }
 
@@ -477,6 +498,7 @@
     font-style: normal;
     padding-left: cal(10);
     padding-right: cal(10);
+    flex-shrink: 0;
 
     @media(max-width: 768px) {
         width: cal(58);
@@ -495,7 +517,7 @@
 .first-span {
     margin-top: cal(15);
     margin-bottom: cal(15);
-    margin-left: cal(530);
+    margin-left: cal(679);
     width: cal(120);
     text-align: center;
 
@@ -514,12 +536,14 @@
 .ext {
     @media(max-width: 768px) {
         height: cal(15);
-        margin-right: cal(131);
+        margin-right: cal(-17);
     }
 }
-.ext-2{
+
+.ext-2 {
     @media(max-width: 768px) {
         width: 100vw;
+        margin-left: cal(148);
     }
 }
 
@@ -535,7 +559,7 @@
     line-height: cal(24);
     text-align: center;
     top: cal(175);
-    left: cal(-215);
+    left: cal(-362);
 
     @media(max-width: 768px) {
         top: cal(58);
@@ -547,7 +571,7 @@
         margin-left: cal(296);
 
         @media(max-width: 768px) {
-            margin-left: cal(241);
+            margin-left: cal(389);
         }
     }
 
@@ -557,7 +581,7 @@
         gap: cal(175);
 
         @media(max-width: 768px) {
-            margin-left: cal(220);
+            margin-left: cal(368);
             gap: cal(50);
         }
 
@@ -578,12 +602,12 @@
     flex-direction: column;
     align-items: center;
     margin-top: cal(63);
-    margin-left: cal(590);
+    margin-left: cal(299);
     width: auto;
 
     @media(max-width: 768px) {
         margin-top: cal(28);
-        margin-left: cal(378);
+        margin-left: cal(568);
     }
 
     .row-4 {
@@ -592,15 +616,15 @@
 
     .flex-row-3 {
         display: flex;
-        column-gap: cal(175);
+        column-gap: cal(170);
         width: cal(460);
         margin-right: auto;
-        margin-left: cal(90);
+        margin-left: cal(386);
 
         @media(max-width: 768px) {
             column-gap: cal(48);
             width: auto;
-            margin-left: cal(-20);
+            margin-left: cal(-64);
         }
 
         span {
@@ -621,7 +645,7 @@
     flex-direction: column;
     align-items: center;
     top: cal(175);
-    right: cal(-168);
+    right: cal(-108);
 
     @media(max-width: 768px) {
         top: cal(58);
@@ -687,4 +711,50 @@
     }
 }
 
+.chart {
+    @media(max-width: 768px) {
+        overflow-x: scroll;
+        height: cal(550);
+        padding-left: cal(40);
+    }
+}
+
+.div-rh {
+    width: cal(174);
+    align-items: center;
+
+    @media(max-width: 768px) {
+        width: cal(58);
+    }
+    .col-3 {
+        margin-right: cal(89);
+        height: cal(233);
+
+        @media(max-width: 768px) {
+            height: cal(69);
+            margin-right: cal(27);
+        }
+    }
+
+    span {
+        margin-top: cal(5);
+    }
+}
+
+.div-financiero{
+    .ball-gray{
+        margin-left: cal(233);
+        @media(max-width: 768px) {
+            margin-left: cal(63);
+        }
+
+    }
+}
+
+.w-span{
+    @media(max-width: 768px) {
+        width: cal(40);
+        margin-left: cal(4);
+    }
+}
 // ORGANIGRAMA - END
