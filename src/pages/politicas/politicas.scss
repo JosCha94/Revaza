@@ -1,11 +1,13 @@
 .sec-p1 {
     padding-top: cal(295);
+
     @media (max-width: 768px) {
         padding-top: cal(180);
     }
 
     div {
         margin-top: cal(24);
+
         @media (max-width: 768px) {
             font-size: cal(18);
         }
@@ -16,6 +18,7 @@
 .sec-p2 {
     margin-top: cal(50);
     padding-bottom: cal(120);
+
     @media (max-width: 768px) {
         font-size: cal(18);
     }
@@ -29,6 +32,7 @@
         margin-top: cal(24) !important;
         margin-bottom: cal(24) !important;
         color: var(--revaza-black);
+
         @media (max-width: 768px) {
             font-size: cal(18);
             line-height: cal(22);
@@ -44,16 +48,20 @@
         font-weight: 600;
         line-height: cal(60);
         margin-bottom: 0px !important;
+
         @media (max-width: 768px) {
             font-size: cal(18);
             line-height: cal(50);
         }
-        
+
     }
+
     em:before {
-        content: "\2022"; /* Código para el círculo • */
+        content: "\2022";
+        /* Código para el círculo • */
         display: inline-block;
-        width: 1em; /* Ancho del círculo */
+        width: 1em;
+        /* Ancho del círculo */
         margin-right: cal(1);
         margin-left: cal(10);
     }

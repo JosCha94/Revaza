@@ -35,6 +35,7 @@
                 line-height: cal(40);
             }
         }
+
         select,
         input {
             width: 100%;
@@ -58,14 +59,14 @@
 
 .sec-c2 {
     margin-top: cal(135);
-    padding-bottom: cal(175);    
+    padding-bottom: cal(175);
 
     @media (max-width: 768px) {
         margin-top: cal(73);
         padding-bottom: cal(132);
     }
 
-    h2{
+    h2 {
         font-size: cal(40);
         line-height: cal(48);
     }
@@ -88,6 +89,6 @@
     }
 }
 
-.sec-c1 .form select option:first-child{
+.sec-c1 .form select option:first-child {
     color: gray
 }
