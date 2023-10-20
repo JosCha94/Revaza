@@ -2,7 +2,6 @@
 wp_footer();
 ?>
 <?php
-$logo = get_field('logo', 139);
 $correo = get_field('correo', 139);
 $telefono = get_field('telefono', 139);
 $direccion = get_field('direccion', 139);
@@ -11,7 +10,7 @@ $facebook = get_field('link_facebbok', 139);
 
 ?>
 <div class="footer container-main">
-    <img class="logo-footer" src="<?php echo $logo['url'] ?>" alt="">
+
     <!-- <div class="out-footer">
         <div class="into-footer">
         <a href="<?php echo get_home_url(); ?>/nosotros">NOSOTROS</a>

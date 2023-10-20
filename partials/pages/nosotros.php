@@ -2,7 +2,8 @@
 // BANNER
 $titulo_ban = get_field("titulo_principal");
 $texto_ban = get_field("texto_descriptivo");
-$imagenes_ban = get_field("listado_de_banners");
+$imagen_ban = get_field("banner_desktop");
+$imagen_ban_mov = get_field("banner_mobile");
 // SOCIOS
 $socios = get_field("listado_de_socios");
 // BANNER2
@@ -20,60 +21,26 @@ $discurso = get_field("discurso");
 $nombre = get_field("nombre");
 $puesto = get_field("puesto");
 $imagen_disc = get_field("imagen");
-$n1 = 0;
-$n2 = 0;
+
 ?>
 <main class="mb-menos-140">
     <section class="relative">
-        <div class="splide h-auto w-auto ocultar-mov banner-carrucel-nosotros">
-            <div class="splide__track">
-                <ul class="splide__list relative">
-                    <?php if ($imagenes_ban) : ?>
-                        <?php foreach ($imagenes_ban as $imagen) : ?>
-                            <?php if ($imagen['dispositivo'] == 'Desktop') : ?>
-                                <?php $n1++; ?>
-                                <li class="splide__slide nosotros-desk">
-                                    <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-nosotros">
-                                    <div class="gradient-overlay-nosotros"></div>
-                                </li>
-
-                            <?php endif; ?>
-                        <?php endforeach ?>
-                    <?php endif; ?>
-                </ul>
-            </div>
-        </div>
-        <div class="splide h-auto w-auto mostrar-mov banner-carrucel-nosotros">
-            <div class="splide__track">
-                <ul class="splide__list">
-                    <?php if ($imagenes_ban) : ?>
-                        <?php foreach ($imagenes_ban as $imagen) : ?>
-                            <?php if ($imagen['dispositivo'] == 'Mobile') : ?>
-                                <?php $n2++; ?>
-                                <li class="splide__slide nosotros-mov">
-                                    <img src="<?= $imagen['imagen_de_fondo']['url'] ?>" alt="<?= $imagen['imagen_de_fondo']['alt'] ?>" class="img-banner-nosotros">
-                                    <div class="gradient-overlay-nosotros"></div>
-                                </li>
-                            <?php endif; ?>
-                        <?php endforeach ?>
-                    <?php endif; ?>
-                </ul>
-            </div>
-        </div>
-        <?php if ($n1 != 0) : ?>
+        <?php if ($imagen_ban) : ?>
+            <div class="img-banner-nosotros ocultar-mov" style="background-image:linear-gradient(0deg, rgba(0, 0, 0, 0.21) 0%, rgba(0, 0, 0, 0.21) 100%),url(<?= $imagen_ban['url'] ?>)"></div>
             <div class="div-banner-nosotros bg-white absolute ocultar-mov">
                 <h1><?= $titulo_ban ?></h1>
                 <p class="p-24 color-brown "><?= $texto_ban ?></p>
             </div>
         <?php endif; ?>
-        <?php if ($n2 != 0) : ?>
+        <?php if ($imagen_ban_mov) : ?>
+            <div class="img-banner-nosotros mostrar-mov" style="background-image:linear-gradient(0deg, rgba(0, 0, 0, 0.21) 0%, rgba(0, 0, 0, 0.21) 100%),url(<?= $imagen_ban_mov['url'] ?>)"></div>
             <div class="div-banner-nosotros bg-white absolute mostrar-mov">
                 <h1><?= $titulo_ban ?></h1>
                 <p class="p-24 color-brown "><?= $texto_ban ?></p>
             </div>
         <?php endif; ?>
     </section>
-    <section class="container sec-socios">
+    <section class="container sec-socios <?= ($imagen_ban_mov) ? '' : 'pt-180' ?>">
         <h2>SOCIOS</h2>
         <div class="div-socios">
             <?php foreach ($socios as $socio) : ?>

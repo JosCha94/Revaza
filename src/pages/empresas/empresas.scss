@@ -36,14 +36,13 @@
 .img-banners-2 {
     width: 100%;
     height: calc(100vw * (831 / var(--width_base)));
-    background-position: top !important;
-    background-repeat: no-repeat !important;
-    background-size: cover !important;
-    position: relative;
-
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
     @media (max-width: 768px) {
         height: cal(797);
-        margin-top: cal(120);
     }
 }
 
@@ -175,8 +174,12 @@
 }
 
 .btn-ir:hover {
-    color: white;
+    background: var(--revaza-linear, radial-gradient(circle, rgba(204,163,110,1) 0%, rgba(0,0,0,0.7903536414565826) 100%));
+    color: #FFF;
+    font-weight: 600;
+    transition: font-weight 0.5s;
 }
+
 
 .btn-ir svg {
     width: calc(100vw * 21 / var(--width_base));
@@ -231,14 +234,23 @@
     top: 0;
     left: 0;
     right: 0;
-    background-color: rgba(0,0,0,0.1);
+    background-color: transparent;    
+    transition: background-color 0.3s; 
     h1{
         font-weight: 800;
         font-size:cal(120);
-        color: #fff;
+        color: transparent;
 
         @media (max-width: 768px) {
             font-size:cal(38);
         }
     }
+}
+
+.overlay-box-empresas:hover{
+    background-color: rgba(0,0,0,0.1);
+    h1{
+        color: #fff;
+        transition: background-color 0.3s; 
+    }   
 }
