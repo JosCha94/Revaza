@@ -28,6 +28,7 @@
 .texto-empresa,
 .logo-empresa {
     width: 50%;
+
     @media (max-width: 768px) {
         width: 100%;
     }
@@ -36,14 +37,13 @@
 .img-banners-2 {
     width: 100%;
     height: calc(100vw * (831 / var(--width_base)));
-    background-position: top !important;
-    background-repeat: no-repeat !important;
-    background-size: cover !important;
-    position: relative;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 
     @media (max-width: 768px) {
         height: cal(797);
-        margin-top: cal(120);
     }
 }
 
@@ -117,7 +117,7 @@
 }
 
 .logo-d {
-       display: none;
+    display: none;
 }
 
 .list-empresas {
@@ -134,6 +134,7 @@
     font-weight: 700;
     line-height: calc(100vw * 72 / var(--width_base));
     margin-bottom: calc(100vw * 12 / var(--width_base));
+
     @media (max-width: 768px) {
         font-size: cal(32);
         line-height: cal(38);
@@ -148,6 +149,7 @@
     font-style: normal;
     font-weight: 300;
     line-height: normal;
+
     @media (max-width: 768px) {
         width: 100%;
         font-size: cal(18);
@@ -175,8 +177,13 @@
 }
 
 .btn-ir:hover {
-    color: white;
+    background: var(--revaza-linear, radial-gradient(circle, rgba(204, 163, 110, 0.8) 10%, rgba(0, 0, 0, 0.7) 100%));
+    // backdrop-filter: blur(10px);
+    color: #FFF;
+    font-weight: 600;
+    transition: font-weight 0.5s;
 }
+
 
 .btn-ir svg {
     width: calc(100vw * 21 / var(--width_base));
@@ -196,6 +203,7 @@
 .logo-empresa img {
     width: calc(100vw * 421 / var(--width_base));
     height: auto;
+
     @media (max-width: 768px) {
         width: auto;
     }
@@ -214,15 +222,15 @@
     /* Para permitir hacer clic en la imagen subyacente */
 }
 
-.pt-120{
-    padding-top:cal(120);
+.pt-120 {
+    padding-top: cal(120);
 }
 
-.box-empresas{
+.box-empresas {
     opacity: 0;
 }
 
-.overlay-box-empresas{
+.overlay-box-empresas {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -231,14 +239,26 @@
     top: 0;
     left: 0;
     right: 0;
-    background-color: rgba(0,0,0,0.1);
-    h1{
-        font-weight: 800;
-        font-size:cal(120);
-        color: #fff;
+    background-color: transparent;
+    transition: background-color 0.3s;
+
+    h1 {
+        font-weight: 800 !important;
+        font-size: cal(120);
+        color: transparent;
 
         @media (max-width: 768px) {
-            font-size:cal(38);
+            font-size: cal(38);
         }
+    }
+}
+
+.overlay-box-empresas:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+    text-align: center;
+
+    h1 {
+        color: rgba(0, 0, 0, 0.7);
+        transition: background-color 0.3s;
     }
 }

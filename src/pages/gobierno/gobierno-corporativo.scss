@@ -110,16 +110,18 @@
         // padding-right: cal(26);
     }
 }
-.box-document:hover{
+
+.box-document:hover {
     background-color: var(--revaza-black);
 }
+
 .box-document:hover a {
     color: var(--revaza-brown);
     text-decoration: underline !important;
     text-underline-offset: cal(5) !important;
 }
 
-.box-document:hover a svg path{
+.box-document:hover a svg path {
     fill: var(--revaza-brown);
 }
 
@@ -739,6 +741,7 @@
     @media(max-width: 768px) {
         width: cal(58);
     }
+
     .col-3 {
         margin-right: cal(89);
         height: cal(233);
@@ -754,9 +757,10 @@
     }
 }
 
-.div-financiero{
-    .ball-gray{
+.div-financiero {
+    .ball-gray {
         margin-left: cal(233);
+
         @media(max-width: 768px) {
             margin-left: cal(63);
         }
@@ -764,11 +768,11 @@
     }
 }
 
-.w-span{
+.w-span {
     @media(max-width: 768px) {
         width: cal(40);
         margin-left: cal(4);
     }
 }
-// ORGANIGRAMA - END
 
+// ORGANIGRAMA - END

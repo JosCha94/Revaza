@@ -7,14 +7,21 @@
 }
 
 .box-inicio {
-    padding-top: calc(100vw * 386 / var(--width_base));
-    width: calc(100vw * 326 / var(--width_base));
+    padding-top: cal(286);
+    width: cal(500);
     margin-left: calc(100vw * 110 / var(--width_base));
+    h1 {
+        width: cal(500);
+    }
+    img{
+        min-width: cal(287);
+        max-width: cal(344);
+        height: auto;
+        margin-top: cal(60);
+    }
+    
 }
 
-.box-inicio h1 {
-    width: calc(100vw * 287 / var(--width_base));
-}
 
 .menu-barra {
     display: flex;
@@ -81,11 +88,11 @@
 }
 
 #banner-home .splide__pagination {
-    top:cal(155);
+    top: cal(155);
     bottom: cal(610);
     left: cal(1650);
 }
 
-#banner-home .splide__pagination li .is-active{
-background: var(--revaza-brown);
+#banner-home .splide__pagination li .is-active {
+    background: var(--revaza-brown);
 }

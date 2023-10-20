@@ -9,10 +9,13 @@
 .img-banner-nosotros {
     height: cal(1095);
     width: 100%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
 
     @media (max-width: 768px) {
         height: cal(797);
-        margin-top: cal(120);
     }
 }
 
@@ -329,8 +332,9 @@
             width: 100%;
         }
 
-        h3{
+        h3 {
             font-weight: 600;
+            margin-top: cal(20);
         }
 
         .p-discurso {
@@ -397,43 +401,47 @@
     // background: linear-gradient(90deg, #1D1B1A 8.03%, rgba(57, 53, 47, 0.00) 82.97%);
     background: linear-gradient(180deg, rgba(0, 0, 0, 0.30) 6.27%, rgba(0, 0, 0, 0.00) 39.31%);
     background-blend-mode: multiply, normal;
-    pointer-events: none; /* Para permitir hacer clic en la imagen subyacente */
-   
+    pointer-events: none;
+    /* Para permitir hacer clic en la imagen subyacente */
+
 }
 
-.socio-b{
+.socio-b {
     display: none;
 }
 
 .card-pilar,
-.card-socio{
+.card-socio {
     opacity: 0;
 }
 
 
 
-.cssanimation, .cssanimation span {
+.cssanimation,
+.cssanimation span {
     animation-duration: 1.25s;
     animation-fill-mode: both;
 }
 
-.cssanimation span { display: inline-block }
+.cssanimation span {
+    display: inline-block
+}
 
-.fadeInBottom { animation-name: fadeInBottom }
+.fadeInBottom {
+    animation-name: fadeInBottom
+}
+
 @keyframes fadeInBottom {
     from {
         opacity: 0;
         transform: translateY(100%);
     }
-    to { opacity: 1 }
+
+    to {
+        opacity: 1
+    }
 }
 
-// .pp1{
-//         /* bottom: calc(100vw * 610 / var(--width_base)); */
-//         right: calc(100vw * 1650 / var(--width_base));
-//         /* border: 4px solid red; */
-//         top: calc(100vw * 180 / var(--width_base));
-//         bottom: 0;
-//         align-items: flex-start;
-//         position: fixed;
-// }
+.pt-180 {
+    padding-top: cal(180);
+}

@@ -1,6 +1,6 @@
 .footer {
     background-color: var(--revaza-dark);
-    padding-top: calc(100vw * 140 / var(--width_base));
+    padding-top: calc(100vw * 70 / var(--width_base));
     padding-bottom: calc(100vw * 140 / var(--width_base));
     margin-top: calc(100vw * 140 / var(--width_base));
     display: flex;
@@ -99,6 +99,7 @@
         padding-left: cal(41);
         padding-right: cal(41);
     }
+
     p {
         color: var(--revaza-white);
         text-align: center;

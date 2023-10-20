@@ -47,6 +47,7 @@
                 line-height: cal(40);
             }
         }
+
         select,
         input {
             width: 100%;
@@ -75,7 +76,7 @@
         padding-bottom: cal(132);
     }
 
-    h2{
+    h2 {
         font-size: cal(40);
         line-height: cal(48);
     }
@@ -220,6 +221,6 @@
     border: solid 1px white !important;
 }
 
-.sec-t1 .form select option:first-child{
+.sec-t1 .form select option:first-child {
     color: gray
 }
