@@ -123,9 +123,9 @@ $gb2 = 0;
                             </div>
                             <div class="flex-row-3 sub-row2">
                                 <span class="text-span"><?= ($comercial['jefaturas']['jefatura_1']) ? $comercial['jefaturas']['jefatura_1'] : '' ?></span>
-                               <span class="text-span"><?= ($comercial['jefaturas']['jefatura_2']) ? $comercial['jefaturas']['jefatura_2'] : '' ?></span>
-                               <span class="text-span"><?= ($comercial['jefaturas']['jefatura_3']) ? $comercial['jefaturas']['jefatura_3'] : '' ?></span>
-                               <span class="text-span"><?= ($comercial['jefaturas']['jefatura_4']) ? $comercial['jefaturas']['jefatura_4'] : '' ?></span>
+                                <span class="text-span"><?= ($comercial['jefaturas']['jefatura_2']) ? $comercial['jefaturas']['jefatura_2'] : '' ?></span>
+                                <span class="text-span"><?= ($comercial['jefaturas']['jefatura_3']) ? $comercial['jefaturas']['jefatura_3'] : '' ?></span>
+                                <span class="text-span"><?= ($comercial['jefaturas']['jefatura_4']) ? $comercial['jefaturas']['jefatura_4'] : '' ?></span>
                             </div>
                             <div class="rows-ventas">
                                 <div class="col-3"></div>
@@ -138,8 +138,8 @@ $gb2 = 0;
                         </div>
                     </div>
                     <div class="flex-col div-rh">
-                    <div class="col-3"></div>
-                    <span class="text-span w-span"><?= ($circulo_plomo['text_col_3']) ? $circulo_plomo['text_col_3'] : '' ?></span>
+                        <div class="col-3"></div>
+                        <span class="text-span w-span"><?= ($circulo_plomo['text_col_3']) ? $circulo_plomo['text_col_3'] : '' ?></span>
                     </div>
                     <div class="flex-col div-financiero">
                         <div class="ball-gray"><?= ($circulo_plomo['text_col_4']) ? $circulo_plomo['text_col_4'] : '' ?></div>
