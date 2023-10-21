@@ -177,10 +177,9 @@
 }
 
 .btn-ir:hover {
-    // background: var(--revaza-linear, radial-gradient(circle, rgba(204, 163, 110, 0.8) 10%, rgba(0, 0, 0, 0.7) 100%));
-    // backdrop-filter: blur(10px);
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.15) 100%), linear-gradient(180deg, #CCA36E 0%, #906F47 100%);
     color: #FFF;
-    font-weight: 600;
+    font-weight: 800;
     transition: font-weight 0.5s;
 }
 
