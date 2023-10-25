@@ -323,7 +323,9 @@
 
     div {
         padding-right: cal(80);
-        padding-top: cal(250);
+        margin-top: auto;
+        margin-bottom: auto;
+        
         width: 50%;
 
         @media (max-width: 768px) {
