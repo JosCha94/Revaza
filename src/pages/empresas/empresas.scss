@@ -97,14 +97,37 @@
     box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: baseline;
+    gap: cal(98);
+    padding-top: cal(103);
+    @media (max-width: 768px) {
+        align-items: center;;
+        gap:cal(0);
+        padding-top: cal(0);
+    }
+
 }
 
 .row-slider-div {
-    width: 25%;
+    width: auto;
     display: flex;
     justify-content: center;
     align-items: center;
+    height: auto;
+    @media (max-width: 768px) {
+       width: 25%;
+    }
+}
+
+.logo-b{
+    min-width:cal(160);
+    max-width: cal(276);
+    width: auto;
+    height: auto;
+}
+.logo-d{
+    min-width:cal(160);
+    max-width: cal(276);
     height: auto;
 }
 
@@ -189,6 +212,33 @@
     height: calc(100vw * 21 / var(--width_base));
 }
 
+.btn-no-ir {
+    display: flex;
+    width: cal(218);
+    height: cal(60);
+    justify-content: center;
+    align-items: center;
+    background: var(--revaza-gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #828282;
+    font-family: Lato;
+    font-size: cal(22);
+    font-style: normal;
+    font-weight: 400;
+    line-height: cal(26);
+    gap: cal(24);
+    text-wrap: nowrap;
+    padding-left: cal(36);
+    padding-right: cal(36);
+}
+
+.btn-no-ir:hover {
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.15) 100%), linear-gradient(180deg, #CCA36E 0%, #906F47 100%);
+    transition: font-weight 0.5s;
+}
+
 .logo-empresa {
     display: flex;
     justify-content: center;
@@ -229,35 +279,3 @@
     opacity: 0;
 }
 
-.overlay-box-empresas {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    right: 0;
-    background-color: transparent;
-    transition: background-color 0.3s;
-
-    h1 {
-        font-weight: 800 !important;
-        font-size: cal(120);
-        color: transparent;
-
-        @media (max-width: 768px) {
-            font-size: cal(38);
-        }
-    }
-}
-
-.overlay-box-empresas:hover {
-    background-color: rgba(0, 0, 0, 0.1);
-    text-align: center;
-
-    h1 {
-        color: rgba(0, 0, 0, 0.7);
-        transition: background-color 0.3s;
-    }
-}

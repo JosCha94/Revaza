@@ -71,21 +71,18 @@ $empresas = get_field("listado_de_empresas");
                             <p class="title-empresa"><?php echo $nombre; ?></p>
                             <p class="subtitle-empresa"><?php echo $detalle; ?></p>
                             <?php if ($url) : ?>
-                                <a class="btn-ir" href="<?php echo $url; ?>">IR A SITIO
+                                <a class="btn-ir" target="_blank" href="<?= $url; ?>">IR A SITIO
                                     <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <path d="M16 10L0.249999 19.0933L0.25 0.906733L16 10Z" fill="white" />
                                     </svg>
                                 </a>
+                            <?php else : ?>
+                                <a class="btn-no-ir" onclick="return false"  href="#">Web en desarrollo</a>                                
                             <?php endif; ?>
                         </div>
                         <div class="logo-empresa">
                             <img src="<?php echo $logo_de_la_empresa['url']; ?>" alt="">
                         </div>
-                        <?php if ($url == '') : ?>
-                            <div class="absolute overlay-box-empresas">
-                                <h1>WEB EN DESARROLLO</h1>
-                            </div>
-                        <?php endif; ?>
                     </div>
                 <?php endwhile; ?>
             <?php else :
