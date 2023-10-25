@@ -75,3 +75,18 @@ $(window).scroll(function () {
     }
   });
 });
+
+$(document).ready(function () {
+
+  $('.div-no-ir').each(function () {
+    $(this).mouseenter(function () {
+      $(this).find('.btn-no-ir').css('display', 'none');
+      $(this).find('.btn-no-ir2').css('display', 'flex');
+    });
+
+    $(this).mouseleave(function () {
+      $(this).find('.btn-no-ir').css('display', 'flex');
+      $(this).find('.btn-no-ir2').css('display', 'none');
+    });
+  });
+});
