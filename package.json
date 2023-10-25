@@ -37,6 +37,7 @@
     "functions.php",
     "header.php",
     "page.php",
-    "style.css"
+    "style.css",
+    "screenshot.png"
   ]
 }
