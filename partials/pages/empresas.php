@@ -77,7 +77,14 @@ $empresas = get_field("listado_de_empresas");
                                     </svg>
                                 </a>
                             <?php else : ?>
-                                <a class="btn-no-ir" onclick="return false"  href="#">Web en desarrollo</a>                                
+                                <div class="div-no-ir">
+                                    <a class="btn-no-ir" onclick="return false" href="">IR A SITIO
+                                        <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M16 10L0.249999 19.0933L0.25 0.906733L16 10Z" fill="white" />
+                                        </svg>
+                                    </a>
+                                    <a class="btn-no-ir2 ocultar" onclick="return false" href="#">Web en desarrollo</a>
+                                </div>
                             <?php endif; ?>
                         </div>
                         <div class="logo-empresa">
