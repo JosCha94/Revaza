@@ -29,6 +29,7 @@ pnpm-lock.yaml
 package.lock.json
 yarn.lock.json
 composer.lock
+generatepress_child.zip
 
 #folders
 wp_data
