@@ -417,14 +417,14 @@
 }
 
 .col-2 {
-    height: cal(40);
+    height: cal(80);
     width: cal(1);
     margin-right: auto;
     margin-left: auto;
     border-left: cal(1) solid var(--revaza-brown);
 
     @media(max-width: 768px) {
-        height: cal(8);
+        height: cal(30);
         margin-left: cal(167);
     }
 }

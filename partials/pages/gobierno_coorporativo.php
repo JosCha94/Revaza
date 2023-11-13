@@ -9,7 +9,6 @@ $texto = get_field("texto");
 $titulo = get_field("titulo");
 $directorio = get_field("directorio");
 $circulo_negro = get_field("circulos_negros");
-$circulo_dorado = get_field("circulo_dorado");
 $circulo_plomo = get_field("circulos_plomos");
 $comercial = get_field("comercial");
 $ventas = get_field("ventas");
@@ -99,7 +98,6 @@ $gb2 = 0;
                     <div class="row-3"></div>
                     <div class="ball-black"><?= ($circulo_negro['texto_2']) ? $circulo_negro['texto_2'] : '' ?></div>
                 </div>
-                <div class="ball-dorada"><?= $circulo_dorado ?></div>
                 <div class="col-2"></div>
                 <div class="flex row-x3">
                     <div class="row-4"></div>
