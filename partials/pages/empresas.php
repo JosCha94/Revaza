@@ -65,20 +65,21 @@ $empresas = get_field("listado_de_empresas");
                     $detalle = get_sub_field('detalle');
                     $url = get_sub_field('url_de_la_empresa');
                     $logo_de_la_empresa = get_sub_field('logo_de_la_empresa');
+                    $id_tag = get_sub_field('id_tag');
             ?>
                     <div class="box-empresas relative">
                         <div class="texto-empresa">
                             <p class="title-empresa"><?php echo $nombre; ?></p>
                             <p class="subtitle-empresa"><?php echo $detalle; ?></p>
                             <?php if ($url) : ?>
-                                <a class="btn-ir" target="_blank" href="<?= $url; ?>">IR A SITIO
+                                <a id="<?= $id_tag ?>" class="btn-ir" target="_blank" href="<?= $url; ?>">IR A SITIO
                                     <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <path d="M16 10L0.249999 19.0933L0.25 0.906733L16 10Z" fill="white" />
                                     </svg>
                                 </a>
                             <?php else : ?>
                                 <div class="div-no-ir">
-                                    <a class="btn-no-ir" onclick="return false" href="">IR A SITIO
+                                    <a id="<?= $id_tag ?>" class="btn-no-ir" onclick="return false" href="">IR A SITIO
                                         <svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                                             <path d="M16 10L0.249999 19.0933L0.25 0.906733L16 10Z" fill="white" />
                                         </svg>
