@@ -10,6 +10,7 @@ $socios = get_field("listado_de_socios");
 $texto_ban2 = get_field("texto_descriptivo2");
 $imagen_ban2 = get_field("imagen_de_fondo");
 // PILARES
+$tex_pilares = get_field("texto");
 $pilares = get_field("listado_de_pilares");
 // PERFIL
 $detalle_mi = get_field("mision");
@@ -73,7 +74,7 @@ $imagen_disc = get_field("imagen");
     <section class="pilares container">
         <div class="texto-pilar">
             <h2>NUESTROS PILARES</h2>
-            <p class="p-24">Somos un grupo empresarial comprometido con la aceleración del crecimiento económico del país y de nuestra gent</p>
+            <p class="p-24"><?= $tex_pilares ?></p>
         </div>
         <div class="ocultar-mov">
             <div class="div-pilares">
