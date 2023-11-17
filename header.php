@@ -5,6 +5,13 @@
   <?php
   wp_head();
   ?>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-5FQQF8WC');</script>
+  <!-- End Google Tag Manager -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,900;1,700&display=swap" rel="stylesheet">
@@ -13,6 +20,10 @@
 </head>
 
 <body class="bg-amber-300">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FQQF8WC"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
   <header class="container-main">
     <!-- Navbar -->
@@ -21,7 +32,7 @@
         <a href="<?php echo get_home_url(); ?>/">
           <img class="logo" src="<?php echo get_home_url(); ?>/wp-content/uploads/2023/10/CorpRevazaLogoBiselado-1.webp" alt="Logo" />
         </a>
-        <div class="navbar-buttons">
+        <div id="click_view_mennu" class="navbar-buttons">
           <svg width="48" height="39" class="open-menu" viewBox="0 0 48 39" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M0 3.12997H48" stroke="#A48054" stroke-width="6" />
             <path d="M0 19.13H48" stroke="#A48054" stroke-width="6" />
