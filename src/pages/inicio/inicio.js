@@ -5,16 +5,18 @@ if ($('#banner-home').length > 0) {
     var splideHome = new Splide("#banner-home", {
         type: "fade",
         perPage: 1,
-        arrows: false,
-        pagination: true,
+        arrows: true,
+        pagination: false,
         autoplay: true,
+        interval: 2000,
         rewind: true,
         rewindSpeed: 1000,
         breakpoints: {
             768: {
+                arrows: false,
                 pagination: false,
             },
-          },
+        },
     });
     splideHome.mount();
 }
