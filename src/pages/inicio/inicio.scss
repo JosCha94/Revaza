@@ -11,6 +11,16 @@
     }
 }
 
+#banner-home {
+    .splide__arrow--prev {
+        left: 1.5rem;
+    }
+
+    .splide__arrow--next {
+        right: 1.5rem;
+    }
+}
+
 
 .box-inicio {
     padding-top: cal(286);
