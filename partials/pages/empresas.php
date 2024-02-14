@@ -37,10 +37,13 @@ $empresas = get_field("listado_de_empresas");
                     <?php foreach (get_field("slider_logos_empresas") as $imagen): ?>
                         <li class="splide__slide">
                             <div class="row-slider-div">
-                                <img class="logo-b" src="<?= $imagen['logos']['url']; ?>"
-                                    alt="<?= $imagen['logos']['alt']; ?>">
-                                <img class="logo-d" src="<?= $imagen['logo_dorado']['url']; ?>"
-                                    alt="<?= $imagen['logo_dorado']['url']; ?>">
+                                <a href="<?= $imagen['url']; ?>" <?= ($imagen['url']) ? '' : 'onclick="return false"' ?>
+                                    target="_blank">
+                                    <img class="logo-b" src="<?= $imagen['logos']['url']; ?>"
+                                        alt="<?= $imagen['logos']['alt']; ?>">
+                                    <img class="logo-d" src="<?= $imagen['logo_dorado']['url']; ?>"
+                                        alt="<?= $imagen['logo_dorado']['url']; ?>">
+                                </a>
                             </div>
                         </li>
                     <?php endforeach ?>

@@ -52,6 +52,7 @@ if ($('#splide-empresas').length > 0) {
   splide_empresas.mount({ AutoScroll });
 }
 
+
 $(document).ready(function () {
   $('.row-slider-div').mouseenter(function () {
     $(this).find('.logo-b').css('display', 'none');
