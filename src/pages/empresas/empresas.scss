@@ -100,9 +100,11 @@
     align-items: baseline;
     gap: cal(98);
     padding-top: cal(103);
+
     @media (max-width: 768px) {
-        align-items: center;;
-        gap:cal(0);
+        align-items: center;
+        ;
+        gap: cal(0);
         padding-top: cal(0);
     }
 
@@ -114,30 +116,37 @@
     justify-content: center;
     align-items: center;
     height: auto;
+    padding-left: cal(25);
+    padding-right: cal(25);
+    height: cal(120);
+
     @media (max-width: 768px) {
-       width: 25%;
+        // width: 25%;
     }
 }
 
-.logo-b{
-    min-width:cal(160);
+.logo-b {
+    min-width: cal(160);
     max-width: cal(276);
     width: auto;
     height: auto;
 }
-.logo-d{
-    min-width:cal(160);
+
+.logo-d {
+    min-width: cal(160);
     max-width: cal(276);
     height: auto;
 }
 
-.div-empresa {
-    width: 100vw;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-}
+// .div-empresa {
+//     width: auto;
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     height: 100%;
+//     padding-left: cal(20);
+//     padding-right: cal(20);
+// }
 
 .logo-d {
     display: none;
@@ -235,8 +244,9 @@
     padding-right: cal(36);
 }
 
-.div-no-ir{
-    width:cal(218);;
+.div-no-ir {
+    width: cal(218);
+    ;
     height: auto;
 }
 
@@ -281,6 +291,6 @@
     opacity: 0;
 }
 
-.ocultar{
+.ocultar {
     display: none;
 }

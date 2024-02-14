@@ -45,7 +45,7 @@ if ($('#splide-empresas').length > 0) {
     gap: "0",
     autoScroll: {
       speed: 1,
-      pauseOnHover: false,
+      pauseOnHover: window.innerWidth >= 768,
       autoStart: true,
     },
   });

@@ -30,42 +30,19 @@ $empresas = get_field("listado_de_empresas");
             </p>
         </div>
     </section>
-    <div class="ocultar-mov <?= ($banner_desktop['imagen']) ? '' : 'pt-120' ?>">
-        <div class="row-slider ocultar-mov">
-            <?php
-            if (have_rows('slider_logos_empresas')):
-                while (have_rows('slider_logos_empresas')):
-                    the_row();
-                    $logo = get_sub_field('logos');
-                    $logo_dorado = get_sub_field('logo_dorado');
-                    $url = get_sub_field('url');
-                    ?><a href="<?= $url ?>" <?= ($url) ? '' : 'onclick="return false"' ?> target="_blank">
-                        <div class="row-slider-div">
-                            <img class="logo-b" src="<?php echo $logo['url']; ?> " alt="">
-                            <img class="logo-d" src="<?php echo $logo_dorado['url']; ?> " alt="">
-                        </div>
-                    </a>
-                    <?php
-                endwhile;
-            endif;
-            ?>
-        </div>
-    </div>
-    <div class="mostrar-mov <?= ($banner_mobile['imagen']) ? '' : 'pt-120' ?>">
+    <div class="<?= ($banner_mobile['imagen']) ? '' : 'pt-120' ?>">
         <div class="row-slider splide" id="splide-empresas">
             <div class="splide__track">
                 <ul class="splide__list">
                     <?php foreach (get_field("slider_logos_empresas") as $imagen): ?>
                         <li class="splide__slide">
-                            <div class="div-empresa">
-                                <img class="logo-b" src="<?= $imagen['logos']['url']; ?> "
+                            <div class="row-slider-div">
+                                <img class="logo-b" src="<?= $imagen['logos']['url']; ?>"
                                     alt="<?= $imagen['logos']['alt']; ?>">
-                                <img class="logo-d" src="<?= $imagen['logo_dorado']['url']; ?> "
+                                <img class="logo-d" src="<?= $imagen['logo_dorado']['url']; ?>"
                                     alt="<?= $imagen['logo_dorado']['url']; ?>">
                             </div>
-
                         </li>
-
                     <?php endforeach ?>
                 </ul>
             </div>
